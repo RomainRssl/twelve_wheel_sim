@@ -53,6 +53,16 @@ Les positions données sont celles des **composants électriques** (encodeurs, s
 | Rev / shift au-dessus de l'écran | 14 | Y = 68,5, X de −45,5 à +45,5 (pas de 7 mm) |
 | Drapeaux de chaque côté de l'écran | 3 + 3 | X = ±64, Y = 41 / 47 / 53 |
 | Anneaux des 5 encodeurs | 5 × 12 | cercle de rayon 11 mm autour de chaque encodeur |
-| Rétroéclairage des boutons | 12 | 8,5 mm au-dessus du centre de chaque bouton |
+| Rétroéclairage des boutons | 12 | 4 mm au-dessus du centre de chaque bouton, sous le capuchon |
 
 Entretoises déplacées pour rester sous le PCB redécoupé : (±90, 58), (±72, −3), (±38, −72).
+
+## Boutons
+
+Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), petit interrupteur CMS d'environ 4,2 × 3,2 mm au centre, LED à 4 mm du centre sous le capuchon.
+
+## Façade ASA (corps `Facade`)
+
+- Coque fermée posée sur la plaque alu : contour = PCB + 2,5 mm, paroi de 2 mm, dessus de 3 mm (z 21 → 24).
+- Ouvertures : fenêtre écran 109,6 × 61,6 mm, Ø 26 mm autour des 5 encodeurs, Ø 12,4 mm pour les 12 boutons, 13,5 × 13,5 mm pour les 3 switchs 7 directions, 10,5 × 14,5 mm pour les 4 molettes, fente rev 100 × 5 mm, fentes drapeaux 5 × 17 mm.
+- Anneaux diffuseurs PETG transparent (Ø 18 → 26, ép. 3 mm) dans les ouvertures des encodeurs, au-dessus des anneaux LED.

@@ -21,8 +21,8 @@ Pièces mécaniques du volant (phase 4 du projet).
 | `W` × `H` | 280 × 150 mm | Contour de la plaque alu |
 | `T` | 4 mm | Épaisseur de la plaque |
 | `qr_pcd`, `qr_d`, `qr_n` | 70 mm, 5,5 mm, 6 | Trous du QR (diamètre de vis à confirmer : M5 ou M6) |
-| `ouvH_x`, `ouvH_bas`, `ouvH_haut`, `ouvH_l` | 96, 14, 30, 20 mm | Ouverture haute des doigts (centre X, centres d'arc bas/haut, largeur) |
-| `ouvB_x`, `ouvB_haut`, `ouvB_bas`, `ouvB_l` | 92, −24, −40, 24 mm | Ouverture basse des doigts |
+| `ouvH_int`, `ouvH_ext`, `ouvH_y1`, `ouvH_y2`, `ouvH_r` | 73, 111, 7,5, 42,5, 10 mm | Ouverture haute des doigts (bords X intérieur/extérieur, bas/haut, rayon) |
+| `ouvB_int`, `ouvB_ext`, `ouvB_y1`, `ouvB_y2`, `ouvB_r` | 74,5, 108, −64,5, −20,7, 12 mm | Ouverture basse des doigts |
 | `h_entretoise` | 8 mm | Hauteur des entretoises plaque → PCB |
 | `t_pcb` | 1,6 mm | Épaisseur du PCB |
 
@@ -30,18 +30,20 @@ Pièces mécaniques du volant (phase 4 du projet).
 
 Façade ASA → PCB principal (+ 2 cartes filles latérales pour les boutons des côtés et les switchs 7 directions) → entretoises → plaque alu → quick release Moza RS07.
 
-### Disposition (relevée sur la photo de face du FSR V2, centre du volant = origine)
+### Disposition (mesurée au pixel sur `fsr_v2_face.png`, 851 px = 280 mm, centre du volant = origine)
 
 | Commande | X, Y (mm) — côté gauche, le droit est symétrique | Support |
 |---|---|---|
-| DRS / P | ∓124, 43 | carte fille |
-| BOX / PL | ∓101, 58 | carte fille |
-| S1 / S2 | ∓76, 61 | PCB principal |
-| K / TR | ∓68, 12 | PCB principal |
-| Molette BB / DIFF | ∓80, 46 | PCB principal (bord) |
-| Switch 7 directions | ∓76, −4 (traverse entre les 2 ouvertures) | PCB principal (bord) |
-| R / N | ∓26, −25 | PCB principal |
-| MGU / MIX | ∓54, −32 | PCB principal |
-| ERS | 0, −44 | PCB principal |
-| TC / ABS | ∓34, −61 | PCB principal |
+| DRS / P | ∓120, 42 | carte fille |
+| BOX / PL | ∓97,5, 56 | carte fille |
+| S1 / S2 | ∓74, 59 | PCB principal |
+| K / TR | ∓63, 14 | PCB principal |
+| Molette BB / DIFF | ∓76, 30 (en haut à l'intérieur de l'ouverture haute) | PCB principal (bord) |
+| Switch 7 directions | ∓77, −3 (traverse entre les 2 ouvertures) | PCB principal (bord) |
+| R / N | ∓25,5, −24 | PCB principal |
+| MGU / MIX | ∓52, −33 | PCB principal |
+| ERS | 0, −43 | PCB principal |
+| TC / ABS | ∓33, −58 | PCB principal |
 | Écran VoCore 5″ | 0, 25 (centre) | PCB principal |
+
+La photo de référence est insérée dans le design SolidCraft (canevas `Reference_FSR_V2`, semi-transparent, devant le modèle).

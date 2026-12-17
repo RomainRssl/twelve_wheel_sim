@@ -1,4 +1,8 @@
-# Commande de test — phase 2 (prototype sur breadboard)
+# Commande de test — phase 2
+
+> **Décision du 17/12/2026 : pas de prototype sur breadboard.** La logique du firmware a été validée en simulation Wokwi ([firmware/simulation](../firmware/simulation/README.md)). Seule la carte **ESP32-S3-DevKitC-1-N8** est commandée, pour valider sur un vrai PC les deux points que la simulation ne couvre pas : la manette USB reconnue par Windows et la liaison avec SimHub. Le premier PCB sert de prototype (rév. A).
+>
+> La liste ci-dessous est conservée pour mémoire, si un test sur breadboard redevient nécessaire.
 
 Objectif : valider chaque bloc électronique sur breadboard avant de dessiner le PCB. Câblage : voir le [schéma du prototype](schema-prototype.png).
 

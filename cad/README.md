@@ -12,7 +12,7 @@ Pièces mécaniques du volant (phase 4 du projet).
 
 | Fichier | Contenu |
 |---|---|
-| `twelve_wheel_sim.sc` | Design SolidCraft paramétrique (v0, 17/12/2026) : plaque alu, entretoises, PCB, écran VoCore 5″ et 5 encodeurs en volumes de repère |
+| `twelve_wheel_sim.sc` | Design SolidCraft paramétrique (v0, 17/12/2026) : plaque alu, entretoises, PCB principal, 2 cartes filles, écran VoCore 5″, 5 encodeurs, 10 boutons, 2 switchs 7 directions, molettes BB/DIFF en volumes de repère |
 
 ### Paramètres principaux
 
@@ -21,6 +21,7 @@ Pièces mécaniques du volant (phase 4 du projet).
 | `W` × `H` | 280 × 150 mm | Contour de la plaque alu |
 | `T` | 4 mm | Épaisseur de la plaque |
 | `qr_pcd`, `qr_d`, `qr_n` | 70 mm, 5,5 mm, 6 | Trous du QR (diamètre de vis à confirmer : M5 ou M6) |
+| `doigt_x`, `doigt_haut`, `doigt_bas`, `doigt_l` | 95, 17, 22, 36 mm | Ouvertures des doigts (centre X, centres d'arc haut/bas, largeur) |
 | `h_entretoise` | 8 mm | Hauteur des entretoises plaque → PCB |
 | `t_pcb` | 1,6 mm | Épaisseur du PCB |
 

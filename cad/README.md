@@ -23,7 +23,9 @@ Plaque : 300 × 164 mm hors tout (oreilles comprises). Les poignées ASA se viss
 
 ## Empilement (de l'avant vers l'arrière)
 
-Façade ASA → PCB principal (une seule carte) → entretoises → plaque alu 4 mm → quick release Moza RS07. Les molettes MAP / CRTL des oreilles sont reliées au PCB par câble.
+Façade ASA → PCB principal (une seule carte, qui monte dans les oreilles jusqu'aux molettes MAP / CRTL et contourne les passages des doigts) → entretoises → plaque alu 4 mm → quick release Moza RS07.
+
+Les positions données sont celles des **composants électriques** (encodeurs, switchs), pas des molettes qu'on touche.
 
 ## Disposition (mesurée sur `gsi_hyper_p1_face.png`, centre du volant = origine)
 
@@ -33,9 +35,9 @@ Façade ASA → PCB principal (une seule carte) → entretoises → plaque alu 4
 | Boutons G1 / D1 | ∓101, 54 |
 | Boutons G2 / D2 | ∓80,5, 48 |
 | Boutons G3 / D3 | ∓71, 30,4 |
-| Switch 7 directions FUEL / OPT (à la place des molettes du GSI) | ∓84, 12,5 |
-| Molettes au pouce SET / PAGE | ∓90, −17 |
-| Molettes des oreilles MAP / CRTL | ∓136, 55 |
+| Switch 7 directions FUEL / OPT (à la place des molettes du GSI) | ∓68, 8,6 |
+| Molettes au pouce SET / PAGE (position du composant électrique) | ∓72, −15 |
+| Molettes des oreilles MAP / CRTL (position du composant électrique) | ∓119,5, 54 |
 | Boutons G4 / D4 | ∓66, −34,6 |
 | Boutons G5 / D5 | ∓64, −54 |
 | Boutons G6 / D6 | ∓54, −72 |

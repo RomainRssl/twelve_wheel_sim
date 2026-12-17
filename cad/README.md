@@ -80,3 +80,22 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 ## Potards des encodeurs
 
 5 boutons (`Potard_BIAS`, `_BBOX`, `_SCRL`, `_TC1`, `_TC2`) : Ø 17 × 14 mm (z 22 → 36), 24 stries verticales Ø 1,6, chanfrein 1 mm sur le dessus, creux Ø 11 × 0,8 et repère de position, axe Ø 6 vers l'encodeur. Ils dépassent de 12 mm au-dessus de la façade, avec 0,5 mm de jeu dans les anneaux diffuseurs (Ø 18).
+
+## Matériau et impression
+
+- Coques en **PETG-CF** (au lieu de l'ASA) ; les efforts du retour de force passent par la plaque alu (vis traversantes métal contre métal), bossages renforcés autour des inserts.
+- Buse : hotend Anycubic acier trempé pour **Kobra S1** (pas S1 Max) — S010362 en 0,6 mm (conseillé pour le CF) ou S010361 en 0,4 mm.
+- Potards en plastique pour l'instant (version alu à étudier).
+
+## Reste à faire en CAO
+
+1. Palettes (2 vitesses + 2 embrayage) : pivots, ressorts, aimants et capteurs Hall, supports.
+2. Fixations : façade ↔ dos (inserts M3), poignées ↔ dos/plaque (conversion des maillages en solides).
+3. Molettes MAP/CRTL et SET/PAGE : roues crantées, axes, support des encodeurs couchés.
+4. Capuchons des switchs 7 directions (FUEL, OPT, MULTI).
+5. Capuchons des boutons : forme finale, pictogrammes, guidage.
+6. Maintien de l'écran 5″.
+7. Arrière : sortie du câble spiralé + serre-câble, encombrement du moyeu QR Moza RS07.
+8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
+9. Contrôle des interférences, surplombs, export STL par pièce.
+10. Export vers KiCad : contour du PCB et positions des composants.

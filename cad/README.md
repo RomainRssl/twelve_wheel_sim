@@ -63,6 +63,12 @@ Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), pet
 
 ## Façade ASA (corps `Facade`)
 
-- Coque fermée posée sur la plaque alu : contour = PCB + 2,5 mm, paroi de 2 mm, dessus de 3 mm (z 21 → 24).
-- Ouvertures : fenêtre écran 109,6 × 61,6 mm, Ø 26 mm autour des 5 encodeurs, Ø 12,4 mm pour les 12 boutons, 13,5 × 13,5 mm pour les 3 switchs 7 directions, 10,5 × 14,5 mm pour les 4 molettes, fente rev 100 × 5 mm, fentes drapeaux 5 × 17 mm.
-- Anneaux diffuseurs PETG transparent (Ø 18 → 26, ép. 3 mm) dans les ouvertures des encodeurs, au-dessus des anneaux LED.
+- Contour relevé sur la photo du GSI Hyper P1 : bosse au-dessus de l'écran (Y = 79), oreilles jusqu'à X = ±149,5 (Y 35 → 69), corps central ±84,5, logements latéraux pour les molettes SET / PAGE (jusqu'à ±97).
+- Coque fermée posée sur la plaque alu (même contour) : paroi 2 mm, dessus 3 mm (z 21 → 24).
+- Ouvertures : écran 109,6 × 61,6, Ø 26 encodeurs, Ø 12,4 boutons, 13,5 × 13,5 switchs 7 directions, fentes rev et drapeaux, fentes des roues (SET/PAGE 10 × 17 à X = ±90, MAP/CRTL 9 × 16 à X = ±135).
+- Roues des molettes (axe X) : SET/PAGE Ø 16 × 10 à (±89,5 ; −16), MAP/CRTL Ø 15 × 8 à (±135 ; 52,7), reliées par un axe aux encodeurs posés sur le PCB.
+- Anneaux diffuseurs PETG transparent (Ø 18 → 26, ép. 3 mm) dans les ouvertures des encodeurs.
+
+## Poignées (provisoire)
+
+Silhouette relevée sur la photo, extrudée sur 44 mm (z −20 → 24). Forme ergonomique et fixation sur la plaque à faire.

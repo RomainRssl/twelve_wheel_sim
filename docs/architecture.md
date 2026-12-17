@@ -1,5 +1,7 @@
 # Architecture électronique — v1
 
+> **Mise à jour du 17/12/2026 (style GSI) :** 12 boutons, 5 encodeurs, 3 switchs 7 directions, 4 molettes au pouce. La matrice passe à 6 × 6 (36 contacts : 12 boutons, 3 × 5 contacts des switchs, 5 clics d'encodeurs, 4 clics de molettes) sur un premier MCP23017. Un **second MCP23017** (adresse 0x21, interruption partagée) lit les rotations des 3 switchs 7 directions et des 2 molettes des oreilles (MAP, CRTL). Les 5 encodeurs et les molettes SET / PAGE restent en direct sur l'ESP32 (14 GPIO, inchangé). LED : 14 + 3 + 3 de régime/drapeaux, 12 boutons, 5 anneaux × 12 = 92 LED. Le détail ci-dessous date de l'étude FSR et sera mis à jour avec le schéma KiCad.
+
 Un ESP32-S3 gère toutes les commandes et les LED. Un hub USB sur le PCB fait passer la manette et l'écran VoCore par le même câble spiralé.
 
 ## Schéma-bloc

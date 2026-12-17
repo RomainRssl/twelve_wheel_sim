@@ -63,8 +63,9 @@ Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), pet
 
 ## Façade ASA (corps `Facade` + `Panneau_encodeurs` + `Cadre_ecran`)
 
-- Contour repris d'une réplique imprimable du GSI Hyper P1 (STL), mis à l'échelle × 1,078 pour loger l'écran 5″ (≈ 301 × 170 mm). Plaque alu au même contour.
-- Coque fermée posée sur la plaque : paroi 2 mm, dessus 3 mm (z 21 → 24).
+- Contour repris d'une réplique imprimable du GSI Hyper P1 (STL), mis à l'échelle × 1,078 pour loger l'écran 5″ (≈ 301 × 170 mm). Plaque alu noyée dans l'impression : contour réduit de 4 mm, logée dans le `Dos_imprime` (ASA, z −2 → 4, fond de 2 mm percé pour les 6 vis du QR Ø 5,5 sur Ø 70, les 6 vis d'entretoises Ø 3,2 et le passage du câble).
+- Coque fermée posée sur le dos imprimé : paroi 2 mm, dessus 3 mm (z 21 → 24).
+- Pastilles PETG transparent Ø 3,2 × 3 mm dans les 20 trous de LEDs (rev + drapeaux).
 - Panneau central séparé (zone des 5 encodeurs + MULTI), comme le panneau carbone du GSI.
 - Cadre d'écran en relief de 2 mm autour de la fenêtre 109,6 × 61,6.
 - Ouvertures : Ø 26 encodeurs, Ø 12,4 boutons, 13,5 × 13,5 switchs 7 directions, 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).

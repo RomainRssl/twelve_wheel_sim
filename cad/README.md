@@ -45,3 +45,14 @@ Les positions données sont celles des **composants électriques** (encodeurs, s
 | Encodeur B BOX | 0, −31,4 |
 | Encodeurs TC1 / TC2 | ∓23,5, −55,7 |
 | Switch 7 directions MULTI | 0, −62,2 |
+
+## LEDs sur le PCB (92 × SK6812 MINI-E, repères 3,2 × 2,8 mm)
+
+| Groupe | Nombre | Position |
+|---|---|---|
+| Rev / shift au-dessus de l'écran | 14 | Y = 68,5, X de −45,5 à +45,5 (pas de 7 mm) |
+| Drapeaux de chaque côté de l'écran | 3 + 3 | X = ±64, Y = 41 / 47 / 53 |
+| Anneaux des 5 encodeurs | 5 × 12 | cercle de rayon 11 mm autour de chaque encodeur |
+| Rétroéclairage des boutons | 12 | 8,5 mm au-dessus du centre de chaque bouton |
+
+Entretoises déplacées pour rester sous le PCB redécoupé : (±90, 58), (±72, −3), (±38, −72).

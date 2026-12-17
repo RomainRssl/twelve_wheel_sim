@@ -125,7 +125,7 @@ for j, pn in enumerate(["1Y", "2Y"]):
 text(bx + 8, by + 140, "VCC=5V xOE=GND", 10.5, fill=QUIET, mono=True)
 netlabel(bx - 20, by + 55, "LED_A", "left"); netlabel(bx - 20, by + 115, "LED_B", "left")
 # résistances + modules
-for j, (name, sub) in enumerate([("Stick 8 (Adafruit 1426)", "simule la barre de régime"), ("Anneau 12 (Adafruit 1643)", "simule un anneau de potard")]):
+for j, (name, sub) in enumerate([("Non câblée en phase 2", "régime + drapeaux : sur le PCB"), ("Anneau 12 (Adafruit 1643)", "simule un anneau de potard")]):
     y = by + 55 + j * 60
     resistor(bx + 120, y, bx + 185, "330 Ω")
     rect(bx + 185, y - 24, 220, 48, "white", LINE, 1.5, 6)

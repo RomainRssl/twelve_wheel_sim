@@ -79,4 +79,4 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 
 ## Potards des encodeurs
 
-5 boutons (`Potard_BIAS`, `_BBOX`, `_SCRL`, `_TC1`, `_TC2`) : Ø 16 × 14 mm (z 22 → 36), 24 stries verticales Ø 1,6, chanfrein 1 mm sur le dessus, creux Ø 11 × 0,8 et repère de position, axe Ø 6 vers l'encodeur. Ils dépassent de 12 mm au-dessus de la façade, avec 1 mm de jeu dans les anneaux diffuseurs (Ø 18).
+5 boutons (`Potard_BIAS`, `_BBOX`, `_SCRL`, `_TC1`, `_TC2`) : Ø 17 × 14 mm (z 22 → 36), 24 stries verticales Ø 1,6, chanfrein 1 mm sur le dessus, creux Ø 11 × 0,8 et repère de position, axe Ø 6 vers l'encodeur. Ils dépassent de 12 mm au-dessus de la façade, avec 0,5 mm de jeu dans les anneaux diffuseurs (Ø 18).

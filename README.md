@@ -44,6 +44,7 @@ Inspiré du Moza FSR V2 (mêmes commandes), avec un écran plus grand et des ann
 - [Liste de composants](docs/bom.md)
 - [Cotes de référence du FSR V2](docs/cotes-fsr-v2.md)
 - [Commande de test de la phase 2](docs/commande-phase2.md)
+- [Simulation Wokwi du prototype](firmware/simulation/README.md)
 - [Schéma de câblage du prototype](docs/schema-prototype.png) (source : `docs/gen_schema_prototype.py`)
 
 ## Avancement

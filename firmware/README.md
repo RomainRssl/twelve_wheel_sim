@@ -10,3 +10,7 @@ Fonctions prévues :
 - Mise à jour par USB
 
 Affectation des broches : voir [docs/architecture.md](../docs/architecture.md).
+
+## Simulation
+
+Avant d'avoir les composants, la logique du firmware se teste dans le navigateur avec Wokwi : voir [simulation/](simulation/README.md).

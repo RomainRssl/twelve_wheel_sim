@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "author": "Twelve Wheel Sim",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led-ring",
+      "id": "ring1",
+      "top": -300,
+      "left": -180,
+      "attrs": {
+        "pixels": "12"
+      }
+    },
+    {
+      "type": "wokwi-led-ring",
+      "id": "ring2",
+      "top": -300,
+      "left": 50,
+      "attrs": {
+        "pixels": "12"
+      }
+    },
+    {
+      "type": "wokwi-led-ring",
+      "id": "ring3",
+      "top": -300,
+      "left": 280,
+      "attrs": {
+        "pixels": "12"
+      }
+    },
+    {
+      "type": "wokwi-ky-040",
+      "id": "enc1",
+      "top": -80,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ky-040",
+      "id": "enc2",
+      "top": 30,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ky-040",
+      "id": "enc3",
+      "top": 140,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "pot1",
+      "top": -60,
+      "left": -520,
+      "attrs": {
+        "travelLength": "30"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "pot2",
+      "top": 50,
+      "left": -520,
+      "attrs": {
+        "travelLength": "30"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "pot3",
+      "top": 160,
+      "left": -520,
+      "attrs": {
+        "travelLength": "30"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 330,
+      "left": -220,
+      "attrs": {
+        "color": "red",
+        "label": "DRS"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 330,
+      "left": -110,
+      "attrs": {
+        "color": "blue",
+        "label": "BOX"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 330,
+      "left": 0,
+      "attrs": {
+        "color": "yellow",
+        "label": "PIT"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn4",
+      "top": 330,
+      "left": 110,
+      "attrs": {
+        "color": "grey",
+        "label": "R"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn5",
+      "top": 330,
+      "left": 220,
+      "attrs": {
+        "color": "green",
+        "label": "N"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "ring1:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "ring1:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ring2:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "ring2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ring3:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "ring3:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:9",
+      "ring1:DIN",
+      "green",
+      []
+    ],
+    [
+      "ring1:DOUT",
+      "ring2:DIN",
+      "green",
+      []
+    ],
+    [
+      "ring2:DOUT",
+      "ring3:DIN",
+      "green",
+      []
+    ],
+    [
+      "enc1:CLK",
+      "esp:10",
+      "blue",
+      []
+    ],
+    [
+      "enc1:DT",
+      "esp:11",
+      "violet",
+      []
+    ],
+    [
+      "enc1:SW",
+      "esp:16",
+      "orange",
+      []
+    ],
+    [
+      "enc1:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "enc1:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "enc2:CLK",
+      "esp:12",
+      "blue",
+      []
+    ],
+    [
+      "enc2:DT",
+      "esp:13",
+      "violet",
+      []
+    ],
+    [
+      "enc2:SW",
+      "esp:17",
+      "orange",
+      []
+    ],
+    [
+      "enc2:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "enc2:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "enc3:CLK",
+      "esp:14",
+      "blue",
+      []
+    ],
+    [
+      "enc3:DT",
+      "esp:15",
+      "violet",
+      []
+    ],
+    [
+      "enc3:SW",
+      "esp:18",
+      "orange",
+      []
+    ],
+    [
+      "enc3:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "enc3:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pot1:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pot1:SIG",
+      "esp:1",
+      "green",
+      []
+    ],
+    [
+      "pot1:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pot2:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pot2:SIG",
+      "esp:2",
+      "green",
+      []
+    ],
+    [
+      "pot2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pot3:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "pot3:SIG",
+      "esp:4",
+      "green",
+      []
+    ],
+    [
+      "pot3:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btn1:1.l",
+      "esp:38",
+      "green",
+      []
+    ],
+    [
+      "btn1:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn2:1.l",
+      "esp:39",
+      "green",
+      []
+    ],
+    [
+      "btn2:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn3:1.l",
+      "esp:40",
+      "green",
+      []
+    ],
+    [
+      "btn3:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn4:1.l",
+      "esp:41",
+      "green",
+      []
+    ],
+    [
+      "btn4:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn5:1.l",
+      "esp:42",
+      "green",
+      []
+    ],
+    [
+      "btn5:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

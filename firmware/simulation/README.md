@@ -1,0 +1,47 @@
+# Simulation Wokwi — phase 2
+
+Simulation dans le navigateur du prototype de la phase 2, pour tester la logique du firmware avant d'avoir les composants.
+
+## Ce qui est simulé
+
+| Composant simulé | Représente sur le volant | Broches ESP32-S3 |
+|---|---|---|
+| 3 encodeurs KY-040 | Encodeurs MGU, ERS, MIX | A/B : 10/11, 12/13, 14/15 · clic : 16, 17, 18 |
+| 3 anneaux de 12 LED en série | Anneaux autour des potards (chaîne B) | 9 |
+| Curseur 1 (haut) | Palette d'embrayage gauche (axe 0–100 %) | 1 |
+| Curseur 2 (milieu) | Palette d'embrayage droite (axe 0–100 %) | 2 |
+| Curseur 3 (bas) | Palette de vitesse + (tout-ou-rien) | 4 |
+| 5 boutons | DRS, BOX, PIT, R, N | 38 à 42 |
+
+## Comportement attendu
+
+- **Tourner un encodeur** : le réglage passe de 1 à 12 et l'anneau correspondant s'allume en jauge (vert → orange → rouge).
+- **Cliquer sur un encodeur** : le réglage revient à sa valeur par défaut, l'anneau flashe en blanc.
+- **Appuyer sur un bouton** : « Bouton DRS appuyé / relâché » dans la console, sans rebond.
+- **Bouger un curseur** : pourcentage de l'embrayage dans la console ; la palette de vitesse s'active au-delà de 60 % et se relâche sous 40 %.
+
+## Lancer la simulation sur wokwi.com
+
+1. Ouvrir [wokwi.com/projects/new/esp32-s3](https://wokwi.com/projects/new/esp32-s3) (compte gratuit conseillé pour sauvegarder).
+2. Onglet `sketch.ino` : tout remplacer par le contenu de [sketch.ino](sketch.ino).
+3. Onglet `diagram.json` : tout remplacer par le contenu de [diagram.json](diagram.json). Les composants et les fils apparaissent.
+4. Ajouter la bibliothèque : bouton **Library Manager** (icône livre) → **+** → `Adafruit NeoPixel`.
+5. Cliquer sur le bouton vert **▶** pour démarrer. La console série s'ouvre en bas.
+
+Pour interagir : cliquer sur les flèches qui apparaissent au survol d’un encodeur pour le tourner, sur son axe pour le clic ; glisser les curseurs ; cliquer sur les boutons.
+
+Si un fil apparaît non connecté après le collage du `diagram.json`, il suffit de le retracer à la main dans l'éditeur.
+
+## Limites de la simulation
+
+- **Pas de MCP23017** : pas de composant officiel dans Wokwi ; les clics et boutons sont câblés en direct. La matrice sera testée sur breadboard.
+- **Pas de liaison USB vers le PC** : ni manette Windows ni SimHub. Les états s'affichent dans la console.
+- **Rien de physique** : toucher, diffusion de la lumière, bruit des vrais capteurs Hall.
+
+## Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `sketch.ino` | Firmware de test |
+| `diagram.json` | Câblage Wokwi |
+| `libraries.txt` | Bibliothèques (Adafruit NeoPixel) |

@@ -1,5 +1,9 @@
 # Twelve Wheel Sim
 
+![Visuel conceptuel du volant Twelve Wheel Sim](docs/images/visuel-concept.jpg)
+
+*Visuel conceptuel généré par IA (Gemini) à partir du cahier des charges : ce n'est pas encore le volant réel.*
+
 Volant de simracing type formule, fait maison : PCB KiCad assemblé par JLCPCB, coque imprimée en 3D (ASA), plaque structurelle en aluminium, firmware ESP32-S3, intégration SimHub.
 
 Inspiré du Moza FSR V2 (mêmes commandes), avec un écran plus grand et des anneaux de LED autour des potards.

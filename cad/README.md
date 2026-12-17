@@ -61,14 +61,16 @@ Entretoises déplacées pour rester sous le PCB redécoupé : (±90, 58), (±72,
 
 Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), petit interrupteur CMS d'environ 4,2 × 3,2 mm au centre, LED à 4 mm du centre sous le capuchon.
 
-## Façade ASA (corps `Facade`)
+## Façade ASA (corps `Facade` + `Panneau_encodeurs` + `Cadre_ecran`)
 
-- Contour relevé sur la photo du GSI Hyper P1 : bosse au-dessus de l'écran (Y = 79), oreilles jusqu'à X = ±149,5 (Y 35 → 69), corps central ±84,5, logements latéraux pour les molettes SET / PAGE (jusqu'à ±97).
-- Coque fermée posée sur la plaque alu (même contour) : paroi 2 mm, dessus 3 mm (z 21 → 24).
-- Ouvertures : écran 109,6 × 61,6, Ø 26 encodeurs, Ø 12,4 boutons, 13,5 × 13,5 switchs 7 directions, fentes rev et drapeaux, fentes des roues (SET/PAGE 10 × 17 à X = ±90, MAP/CRTL 9 × 16 à X = ±135).
-- Roues des molettes (axe X) : SET/PAGE Ø 16 × 10 à (±89,5 ; −16), MAP/CRTL Ø 15 × 8 à (±135 ; 52,7), reliées par un axe aux encodeurs posés sur le PCB.
-- Anneaux diffuseurs PETG transparent (Ø 18 → 26, ép. 3 mm) dans les ouvertures des encodeurs.
+- Contour repris d'une réplique imprimable du GSI Hyper P1 (STL), mis à l'échelle × 1,078 pour loger l'écran 5″ (≈ 301 × 170 mm). Plaque alu au même contour.
+- Coque fermée posée sur la plaque : paroi 2 mm, dessus 3 mm (z 21 → 24).
+- Panneau central séparé (zone des 5 encodeurs + MULTI), comme le panneau carbone du GSI.
+- Cadre d'écran en relief de 2 mm autour de la fenêtre 109,6 × 61,6.
+- Ouvertures : Ø 26 encodeurs, Ø 12,4 boutons, 13,5 × 13,5 switchs 7 directions, 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).
+- Boutons repositionnés sur les trous de la réplique : (∓102,1 ; 51,9), (∓81,7 ; 46,9), (∓71,5 ; 28,8), (∓70,1 ; −36,2), (∓65,7 ; −58,1), (∓52,1 ; −75,5).
+- PCB rogné de ~2 mm en haut des oreilles pour rester dans la coque.
 
-## Poignées (provisoire)
+## Poignées
 
-Silhouette relevée sur la photo, extrudée sur 44 mm (z −20 → 24). Forme ergonomique et fixation sur la plaque à faire.
+Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), importées comme maillages. Les fichiers de la réplique ne sont pas dans ce dépôt (licence inconnue) ; le fichier `.sc` qui les contient reste en local.

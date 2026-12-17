@@ -27,6 +27,9 @@ Simulation dans le navigateur du prototype de la phase 2, pour tester la logique
 3. Onglet `diagram.json` : tout remplacer par le contenu de [diagram.json](diagram.json). Les composants et les fils apparaissent.
 4. Ajouter la bibliothèque : bouton **Library Manager** (icône livre) → **+** → `Adafruit NeoPixel`.
 5. Cliquer sur le bouton vert **▶** pour démarrer. La console série s'ouvre en bas.
+6. Si tous les composants ne sont pas visibles : cliquer dans la zone de simulation puis appuyer sur **F** (ou menu ⋮ → **Fit**) pour tout afficher.
+
+Les 3 anneaux s'allument dès le démarrage, en jauge (MGU = 4, ERS = 3, MIX = 8). En simulation, la luminosité est au maximum pour qu'ils soient bien visibles ; sur le volant, elle sera plafonnée.
 
 Pour interagir : cliquer sur les flèches qui apparaissent au survol d’un encodeur pour le tourner, sur son axe pour le clic ; glisser les curseurs ; cliquer sur les boutons.
 

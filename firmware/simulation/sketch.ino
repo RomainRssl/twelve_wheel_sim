@@ -29,7 +29,9 @@
 const uint8_t  LED_PIN        = 9;
 const uint8_t  LEDS_PER_RING  = 12;
 const uint8_t  RING_COUNT     = 3;
-const uint8_t  LED_BRIGHTNESS = 60;    // plafond de luminosité (0-255), comme sur le volant
+// Simulation : pleine luminosité, sinon Wokwi affiche les LED presque noires.
+// Sur le volant, on redescendra vers 60 pour limiter le courant.
+const uint8_t  LED_BRIGHTNESS = 255;
 const uint8_t  LEVEL_MIN      = 1;
 const uint8_t  LEVEL_MAX      = 12;
 const uint32_t DEBOUNCE_MS    = 20;

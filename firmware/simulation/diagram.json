@@ -13,8 +13,8 @@
     {
       "type": "wokwi-led-ring",
       "id": "ring1",
-      "top": -300,
-      "left": -180,
+      "top": -190,
+      "left": -160,
       "attrs": {
         "pixels": "12"
       }
@@ -22,8 +22,8 @@
     {
       "type": "wokwi-led-ring",
       "id": "ring2",
-      "top": -300,
-      "left": 50,
+      "top": -190,
+      "left": -10,
       "attrs": {
         "pixels": "12"
       }
@@ -31,8 +31,8 @@
     {
       "type": "wokwi-led-ring",
       "id": "ring3",
-      "top": -300,
-      "left": 280,
+      "top": -190,
+      "left": 140,
       "attrs": {
         "pixels": "12"
       }
@@ -40,29 +40,29 @@
     {
       "type": "wokwi-ky-040",
       "id": "enc1",
-      "top": -80,
-      "left": 330,
+      "top": -60,
+      "left": 300,
       "attrs": {}
     },
     {
       "type": "wokwi-ky-040",
       "id": "enc2",
-      "top": 30,
-      "left": 330,
+      "top": 60,
+      "left": 300,
       "attrs": {}
     },
     {
       "type": "wokwi-ky-040",
       "id": "enc3",
-      "top": 140,
-      "left": 330,
+      "top": 180,
+      "left": 300,
       "attrs": {}
     },
     {
       "type": "wokwi-slide-potentiometer",
       "id": "pot1",
-      "top": -60,
-      "left": -520,
+      "top": -150,
+      "left": -420,
       "attrs": {
         "travelLength": "30"
       }
@@ -70,8 +70,8 @@
     {
       "type": "wokwi-slide-potentiometer",
       "id": "pot2",
-      "top": 50,
-      "left": -520,
+      "top": -30,
+      "left": -420,
       "attrs": {
         "travelLength": "30"
       }
@@ -79,8 +79,8 @@
     {
       "type": "wokwi-slide-potentiometer",
       "id": "pot3",
-      "top": 160,
-      "left": -520,
+      "top": 90,
+      "left": -420,
       "attrs": {
         "travelLength": "30"
       }
@@ -88,8 +88,8 @@
     {
       "type": "wokwi-pushbutton",
       "id": "btn1",
-      "top": 330,
-      "left": -220,
+      "top": 380,
+      "left": -200,
       "attrs": {
         "color": "red",
         "label": "DRS"
@@ -98,7 +98,7 @@
     {
       "type": "wokwi-pushbutton",
       "id": "btn2",
-      "top": 330,
+      "top": 380,
       "left": -110,
       "attrs": {
         "color": "blue",
@@ -108,8 +108,8 @@
     {
       "type": "wokwi-pushbutton",
       "id": "btn3",
-      "top": 330,
-      "left": 0,
+      "top": 380,
+      "left": -20,
       "attrs": {
         "color": "yellow",
         "label": "PIT"
@@ -118,8 +118,8 @@
     {
       "type": "wokwi-pushbutton",
       "id": "btn4",
-      "top": 330,
-      "left": 110,
+      "top": 380,
+      "left": 70,
       "attrs": {
         "color": "grey",
         "label": "R"
@@ -128,8 +128,8 @@
     {
       "type": "wokwi-pushbutton",
       "id": "btn5",
-      "top": 330,
-      "left": 220,
+      "top": 380,
+      "left": 160,
       "attrs": {
         "color": "green",
         "label": "N"

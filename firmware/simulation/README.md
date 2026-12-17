@@ -20,6 +20,24 @@ Simulation dans le navigateur du prototype de la phase 2, pour tester la logique
 - **Appuyer sur un bouton** : « Bouton DRS appuyé / relâché » dans la console, sans rebond.
 - **Bouger un curseur** : pourcentage de l'embrayage dans la console ; la palette de vitesse s'active au-delà de 60 % et se relâche sous 40 %.
 
+## Envoyer des données « jeu » (comme SimHub)
+
+Dans la zone de saisie en bas de la console série, taper une commande puis **Entrée** :
+
+| Commande | Effet |
+|---|---|
+| `MGU=7`, `ERS=5`, `MIX=2` | Valeur envoyée par le jeu (1 à 12) : l'anneau correspondant la suit |
+| `RPM=80` | Régime moteur en % du maximum |
+| `RPM=96` | À partir de 95 % : les 3 anneaux clignotent en rouge (passage de rapport) |
+| `RPM=50` | Repasse sous 95 % : les jauges reviennent |
+| `BRIGHT=80` | Luminosité des LED (0 à 255) |
+| `STATUS` | Affiche l'état complet (réglages, régime, palettes) |
+| `HELP` | Affiche l'aide |
+
+Les commandes ne tiennent pas compte des majuscules ni des espaces. Le firmware répond `OK ...` ou `ERR ...`.
+
+Ce format `NOM=VALEUR` est celui que le plugin « Custom serial devices » de SimHub pourra envoyer sur le vrai volant (par exemple `RPM=` suivi d'une formule sur le régime du jeu).
+
 ## Lancer la simulation sur wokwi.com
 
 1. Ouvrir [wokwi.com/projects/new/esp32-s3](https://wokwi.com/projects/new/esp32-s3) (compte gratuit conseillé pour sauvegarder).

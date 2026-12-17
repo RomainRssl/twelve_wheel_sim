@@ -6,6 +6,7 @@
  *   - 3 anneaux de 12 LED en série -> jauge du réglage de chaque encodeur
  *   - 3 potentiomètres à glissière -> palettes à capteur Hall (2 embrayages + 1 palette de vitesse)
  *   - 5 boutons -> DRS, BOX, PIT, R, N
+ *   - commandes série (MGU=7, RPM=96, ...) -> données du jeu, comme les enverra SimHub
  *
  * Tout l'état des commandes s'affiche dans la console série (115200 bauds).
  *
@@ -141,8 +142,24 @@ void drawRing(uint8_t ring, int level) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Données « jeu » reçues sur le port série (comme les enverra SimHub)
+// ---------------------------------------------------------------------------
+const int      SHIFT_PERCENT  = 95;   // régime (en %) à partir duquel on demande de passer le rapport
+const uint32_t SHIFT_BLINK_MS = 60;   // période du clignotement « shift »
+
+int      rpmPercent    = 0;           // régime moteur en % du régime max
+bool     shiftBlinkOn  = false;
+uint32_t shiftBlinkAt  = 0;
+
 void drawAllRings() {
-  for (uint8_t r = 0; r < RING_COUNT; r++) drawRing(r, encoders[r].level);
+  if (rpmPercent >= SHIFT_PERCENT) {
+    // Alerte de passage de rapport : tous les anneaux clignotent en rouge
+    uint32_t c = shiftBlinkOn ? rings.Color(255, 0, 0) : rings.Color(0, 0, 0);
+    for (uint16_t i = 0; i < LEDS_PER_RING * RING_COUNT; i++) rings.setPixelColor(i, c);
+  } else {
+    for (uint8_t r = 0; r < RING_COUNT; r++) drawRing(r, encoders[r].level);
+  }
   rings.show();
 }
 
@@ -190,6 +207,7 @@ void setup() {
   for (uint8_t i = 0; i < RING_COUNT; i++) {
     Serial.printf("%s = %d\n", encoders[i].name, encoders[i].level);
   }
+  Serial.println("Commandes série : tape HELP puis Entrée.");
 }
 
 // ---------------------------------------------------------------------------
@@ -268,9 +286,110 @@ void handlePaddles() {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Commandes série
+//   Format : NOM=VALEUR, une commande par ligne (insensible à la casse)
+//   MGU=1..12  ERS=1..12  MIX=1..12   -> valeur envoyée par le jeu, l'anneau la suit
+//   RPM=0..100                        -> régime en % ; >= 95 : les anneaux clignotent (shift)
+//   BRIGHT=0..255                     -> luminosité des LED
+//   STATUS                            -> affiche l'état complet
+//   HELP                              -> affiche l'aide
+//   Ce format pourra être envoyé tel quel par le plugin « Custom serial devices » de SimHub.
+// ---------------------------------------------------------------------------
+char    cmdBuffer[40];
+uint8_t cmdLength = 0;
+
+void printHelp() {
+  Serial.println("--- Commandes ---");
+  Serial.println("MGU=1..12 | ERS=1..12 | MIX=1..12 : valeur du jeu, l'anneau suit");
+  Serial.println("RPM=0..100 : régime en %, clignotement rouge à partir de 95");
+  Serial.println("BRIGHT=0..255 : luminosité des LED");
+  Serial.println("STATUS : état complet | HELP : cette aide");
+}
+
+void printStatus() {
+  Serial.println("--- État ---");
+  for (uint8_t i = 0; i < RING_COUNT; i++) Serial.printf("%s = %d\n", encoders[i].name, encoders[i].level);
+  Serial.printf("RPM = %d %%%s\n", rpmPercent, rpmPercent >= SHIFT_PERCENT ? " (SHIFT !)" : "");
+  for (uint8_t i = 0; i < PADDLE_COUNT; i++) {
+    if (paddles[i].isAxis) Serial.printf("%s : %d %%\n", paddles[i].name, max(paddles[i].lastPercent, 0));
+    else Serial.printf("%s : %s\n", paddles[i].name, paddles[i].pressed ? "appuyée" : "relâchée");
+  }
+}
+
+void processCommand(char *cmd) {
+  // Mise en majuscules et suppression des espaces
+  uint8_t w = 0;
+  for (uint8_t r = 0; cmd[r]; r++) if (cmd[r] != ' ') cmd[w++] = toupper(cmd[r]);
+  cmd[w] = 0;
+  if (w == 0) return;
+
+  if (strcmp(cmd, "HELP") == 0) { printHelp(); return; }
+  if (strcmp(cmd, "STATUS") == 0) { printStatus(); return; }
+
+  char *eq = strchr(cmd, '=');
+  if (!eq || eq[1] == 0) { Serial.printf("ERR commande inconnue : %s (tape HELP)\n", cmd); return; }
+  *eq = 0;
+  const char *name = cmd;
+  int value = atoi(eq + 1);
+
+  for (uint8_t i = 0; i < RING_COUNT; i++) {
+    if (strcmp(name, encoders[i].name) == 0) {
+      if (value < LEVEL_MIN || value > LEVEL_MAX) { Serial.printf("ERR %s doit être entre %d et %d\n", name, LEVEL_MIN, LEVEL_MAX); return; }
+      encoders[i].level = value;
+      drawAllRings();
+      Serial.printf("OK %s=%d (jeu)\n", name, value);
+      return;
+    }
+  }
+  if (strcmp(name, "RPM") == 0) {
+    if (value < 0 || value > 100) { Serial.println("ERR RPM doit être entre 0 et 100"); return; }
+    bool wasShift = rpmPercent >= SHIFT_PERCENT;
+    rpmPercent = value;
+    if (rpmPercent >= SHIFT_PERCENT && !wasShift) Serial.println("SHIFT !");
+    shiftBlinkOn = true;
+    shiftBlinkAt = millis();
+    drawAllRings();
+    Serial.printf("OK RPM=%d\n", value);
+    return;
+  }
+  if (strcmp(name, "BRIGHT") == 0) {
+    if (value < 0 || value > 255) { Serial.println("ERR BRIGHT doit être entre 0 et 255"); return; }
+    rings.setBrightness(value);
+    drawAllRings();
+    Serial.printf("OK BRIGHT=%d\n", value);
+    return;
+  }
+  Serial.printf("ERR paramètre inconnu : %s (tape HELP)\n", name);
+}
+
+void handleSerial() {
+  while (Serial.available()) {
+    char c = Serial.read();
+    if (c == '\n' || c == '\r') {
+      cmdBuffer[cmdLength] = 0;
+      processCommand(cmdBuffer);
+      cmdLength = 0;
+    } else if (cmdLength < sizeof(cmdBuffer) - 1) {
+      cmdBuffer[cmdLength++] = c;
+    }
+  }
+}
+
+void handleShiftBlink() {
+  if (rpmPercent < SHIFT_PERCENT) return;
+  if (millis() - shiftBlinkAt >= SHIFT_BLINK_MS) {
+    shiftBlinkAt = millis();
+    shiftBlinkOn = !shiftBlinkOn;
+    drawAllRings();
+  }
+}
+
 void loop() {
+  handleSerial();
   handleEncoders();
   handleButtons();
   handlePaddles();
+  handleShiftBlink();
   delay(2);
 }

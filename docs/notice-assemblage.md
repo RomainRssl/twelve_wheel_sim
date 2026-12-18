@@ -83,7 +83,7 @@ Conseils :
     - Coller les 6 cartes Hall sous les tablettes des supports et passer les fils par les trous Ø 6 du dos.
     - Visser chaque support avec 8 vis M3 × 8.
     - Placer le ressort des embrayages, présenter les 3 palettes dans leurs fentes, enfiler la tige M3 et serrer les écrous nylstop sans bloquer la rotation. Vis des supports : M3 × 8.
-13. **Câble** : brancher le câble USB-C spiralé et le passer dans le serre-câble. 🚧
+13. **Câble** : brancher la fiche du câble USB-C spiralé dans la prise, au-dessus du QR. Enfiler le serre-câble par le côté du QR (le câble passe dans la fente), puis le visser avec 2 vis M3 × 10.
 
 ## 6. Mise en route
 

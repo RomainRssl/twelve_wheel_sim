@@ -108,7 +108,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 4. ~~Capuchons des switchs 7 directions~~ : faits (voir plus bas).
 5. ~~Capuchons des boutons~~ : faits (voir plus bas). Pictogrammes encore à définir.
 6. ~~Maintien de l'écran 5″~~ : fait (voir plus bas).
-7. Arrière : sortie du câble spiralé + serre-câble, encombrement du QR Moza 70 mm.
+7. ~~Arrière~~ : fait (voir plus bas).
 8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
 9. Contrôle des interférences, surplombs, export STL par pièce.
 10. Export vers KiCad : contour du PCB et positions des composants.
@@ -212,3 +212,13 @@ L'écran (119,3 × 68,7 × 3,6) a une dalle en verre de 0,2 mm très fragile, sa
 - **Carte et câble** : la fenêtre de la bride laisse la place à la carte MPRO et à la sortie USB-C. La position exacte du connecteur reste à vérifier sur la pièce ou sur le STEP de VoCore.
 - **Switchs 7 directions** : leurs volumes de repère ont été corrigés (boîtier 13 × 13 × 6 et tige Ø 4) pour ne plus traverser la façade.
 - **Montage** : façade retournée, poser le joint avant, l'écran, la mousse arrière, puis visser la bride, avant de mettre le PCB.
+
+## Arrière : QR Moza, prise USB-C et serre-câble
+
+![Arrière du volant](arriere_serre_cable.png)
+
+- **QR Moza 70 mm** (`QR_Moza`) : il est fixé par 6 vis M5 sur le cercle de 70 mm, au centre (0 ; 0). Le volume dessiné n'est qu'un encombrement approximatif (collerette Ø 80 × 8, corps Ø 56 × 28), en attendant les vraies cotes : à mesurer à la réception. Il ne touche ni les palettes, ni leurs supports, ni le dos.
+- **Prise USB-C** (`Prise_USB_C`) : prise verticale montée sous le PCB en (0 ; 55), avec l'ouverture vers l'arrière, entre la plaque et le PCB (z 4,5 → 12). Elle est en face du passage de câble existant (16 × 8 dans la plaque et le dos). La référence exacte sera choisie dans KiCad.
+- **Fiche** (`Fiche_USB_C`) : fiche droite du câble spiralé. Le surmoulage de 12,3 × 6,5 × 20 arrive au ras du dos.
+- **Serre-câble** (`Serre_cable`, PETG-CF) : un capot de 18 × 13 × 24 mm, avec une semelle de 34 × 13 et des congés partout. Il coiffe le surmoulage et le câble sort par un trou Ø 4,8 au fond. Il est ouvert côté QR, pour l'enfiler une fois la fiche branchée, puis il est vissé par 2 vis M3 × 10 en (±13 ; 55), à travers le dos, dans la plaque alu taraudée. Une traction sur le câble est reprise par le capot et la plaque, pas par la prise soudée au PCB.
+- **À vérifier** : le surmoulage du câble choisi doit faire au plus 12,3 × 6,5 mm. Sinon, il suffit d'agrandir le logement du capot (13,3 × 7,3).

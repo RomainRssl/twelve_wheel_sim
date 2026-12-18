@@ -110,19 +110,25 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 
 ![Palettes vues de l'arrière](palettes_vue.png)
 
-Chaque côté porte 3 palettes sur un même support imprimé et un même axe :
+Chaque côté porte 3 palettes sur un même support imprimé et un même axe (x = ±60, z = −30).
 
-| Palette | Usage | Envergure (Y) | Bout de palette |
-|---|---|---|---|
-| `Palette_Vit_*` | Vitesses (montée à droite, descente à gauche) | y 0 → 30 au pivot, −6 → 38 au bout | x ±146, derrière le haut de la poignée |
-| `Palette_Emb_*` | Embrayages (lecture analogique) | y −52 → −20 au pivot | x ±140, derrière le bas de la poignée |
-| `Palette_FN_*` | Fonction (au choix dans SimHub) | y 44 → 60 au pivot | x ±112, derrière la corne haute |
+| Palette | Usage | Plan de la lame | Bout de palette | Course en bout |
+|---|---|---|---|---|
+| `Palette_Vit_*` | Vitesses | z −32 → −27 | x ±146 | **5 mm** |
+| `Palette_Emb_*` | Embrayages (analogiques) | z −38 → −33 | x ±140 | **10 mm** |
+| `Palette_FN_*` | Fonction | z −32 → −27 | x ±112 | **4 mm** |
 
-- **Pivot** : axe parallèle à Y en x = ±60, z = −28. Une tige filetée M3 inox de 125 mm par côté (trou Ø 3,1 dans le support, Ø 3,2 dans les palettes), tenue par des écrous nylstop.
-- **Support** (`Support_palettes_G/D`) : semelle 26 × 120 × 4 mm et âme de 10 mm. 8 vis M3 × 10 traversent le dos imprimé et se vissent dans la plaque alu, taraudée M3 (perçage Ø 2,5). Des fentes de 0,4 mm de jeu par côté logent les moyeux Ø 10.
-- **Rappel et butées** : un ressort Ø 5 × 6 mm entre la tablette du support et la palette (logé dans un lamage de chaque côté). Au repos, un ergot sur le moyeu appuie contre le plafond de la fente. En tirant, la palette vient sur une butée de la tablette : 0,7 mm de course à la butée, soit environ 2,4 mm en bout de palette.
-- **Capteur** : aimant Ø 5 × 2 N52 noyé dans la palette à x ±71,5. DRV5055 sur une petite carte 11 × 10 mm collée sous la tablette. Écart de 1,3 mm au repos, qui se réduit quand on tire. Un passage de fils Ø 6 dans le dos et la plaque, en (±79, 38), rejoint le PCB principal.
-- **Dégagements vérifiés** : aucune interférence avec les autres corps solides. Palette en butée, il reste ≥ 0,8 mm avec le maillage des poignées (3,3 mm au repos pour l'embrayage, 5,2 mm pour les vitesses).
-- **Impression** : palettes à plat (face arrière sur le plateau), supports debout sur la semelle. PETG-CF.
+Aucun fabricant (Fanatec, Simagic, Asetek, Ascher) ne publie la course de ses palettes : ces valeurs sont des cibles. Les butées sont imprimées dans le support, donc il suffit de les limer ou de les recharger pour ajuster.
 
-À valider au premier essai : la sensibilité des embrayages (course de l'aimant ≈ 0,35 mm). Si la plage est trop courte, on peut rapprocher la butée du bout ou éloigner l'aimant du pivot.
+- **Pivot** : une tige filetée M3 inox de 125 mm par côté (trou Ø 3,1 dans le support, Ø 3,2 dans les moyeux Ø 10), tenue par des écrous nylstop.
+- **Support** (`Support_palettes_G/D`) : semelle 26 × 120 × 4 mm et âme de 10 mm, profonde de 45 mm. 8 vis M3 × 10 traversent le dos et se vissent dans la plaque alu, taraudée M3 (perçage Ø 2,5). Les tablettes du haut portent les capteurs, les ressorts et les butées de fin de course.
+- **Repos** : le ressort pousse la palette vers l'arrière, jusqu'à ce que l'ergot du moyeu touche le plafond de la fente.
+- **Ressorts** : Ø 5 mm, longueur libre 10 mm pour les vitesses et la fonction (logés à 8 mm), 14 mm pour les embrayages (logés à 11,6 mm).
+- **Capteurs** : **DRV5055A4** (±169 mT) sur une carte de 11 × 10 mm collée sous la tablette, aimant Ø 5 × 2 N52 noyé dans la palette. La version A1 saturait à ces distances.
+  - Vitesses et fonction : aimant à 11,5 mm du pivot, 3,3 mm sous le capteur au repos. Environ 80 → 110 mT, à lire par seuil.
+  - Embrayages : aimant à 35 mm du pivot, 6,9 mm sous le capteur au repos, 2,5 mm en fin de course. Environ 17 → 120 mT, soit à peu près 1 000 pas d'ADC exploitables.
+- **Fils** : un passage Ø 6 dans le dos et la plaque, en (±79, 38).
+- **Dégagements vérifiés** : aucune interférence entre corps solides. Palette en butée, il reste 2,2 mm avec la poignée pour les vitesses et 1,3 mm pour les embrayages.
+- **Impression** : palettes à plat, supports debout sur la semelle. PETG-CF.
+
+Option à étudier : un « clac » magnétique pour les vitesses (paire d'aimants qui retient la palette au repos, comme sur les modules du commerce) à la place du ressort.

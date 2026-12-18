@@ -2,7 +2,7 @@
 
 > **Statut : trame.** Les étapes marquées 🚧 dépendent de la CAO ou du PCB, qui ne sont pas encore terminés. Elles seront complétées, avec photos et schémas, au fur et à mesure.
 
-Volant de simracing style endurance (inspiré du GSI Hyper P1), écran 5″, 12 boutons rétroéclairés, 5 potards avec anneau de LEDs, 3 switchs 7 directions, 4 molettes, 6 palettes à capteur Hall. Montage sur base Moza par le quick release RS07.
+Volant de simracing style endurance (inspiré du GSI Hyper P1), écran 5″, 12 boutons rétroéclairés, 5 potards avec anneau de LEDs, 3 switchs 7 directions, 4 molettes, 6 palettes à capteur Hall. Montage sur base Moza par le QR Moza 70 mm.
 
 ## 0. Avant de commencer
 
@@ -29,7 +29,7 @@ Toute la liste, avec références, quantités et prix : [nomenclature.xlsx](nome
 
 1. Commander le PCB principal et les cartes des palettes chez JLCPCB avec l'assemblage CMS, à partir des fichiers du dossier [`hardware/production/`](../hardware/) (Gerber, BOM, CPL). 🚧
 2. Commander les composants traversants (encodeurs, switchs 7 directions s'ils ne sont pas posés par JLCPCB).
-3. Commander l'écran VoCore 5″, le quick release Moza RS07, le câble USB-C spiralé.
+3. Commander l'écran VoCore 5″, le QR Moza 70 mm (réf. RS07), le câble USB-C spiralé.
 4. Faire découper la plaque alu 4 mm à partir du fichier DXF du dossier [`cad/`](../cad/). 🚧
 5. Quincaillerie : inserts laiton M3, vis M3 et M5, aimants, ressorts, axes des palettes.
 
@@ -66,7 +66,7 @@ Conseils :
 ## 5. Assembler le volant
 
 1. **Plaque alu dans le dos imprimé** : poser la plaque dans son logement.
-2. **Quick release** : fixer le Moza RS07 à l'arrière par les 6 vis M5 (cercle de 70 mm), qui traversent le dos et la plaque.
+2. **Quick release** : fixer le QR Moza à l'arrière par les 6 vis M5 (cercle de 70 mm), qui traversent le dos et la plaque.
 3. **Entretoises** : visser les 6 entretoises sur la plaque.
 4. **Écran** : mettre en place l'écran VoCore 5″ et son maintien. 🚧
 5. **PCB** : poser le PCB sur les entretoises, raccorder l'écran au port USB du hub. 🚧

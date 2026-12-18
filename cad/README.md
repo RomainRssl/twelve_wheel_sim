@@ -15,7 +15,7 @@ Pièces mécaniques du volant (phase 4 du projet). **Style retenu le 17/12/2026 
 | Paramètre | Valeur | Rôle |
 |---|---|---|
 | `T` | 4 mm | Épaisseur de la plaque alu |
-| `qr_pcd`, `qr_d`, `qr_n` | 70 mm, 5,5 mm, 6 | Trous du QR Moza RS07 (diamètre de vis à confirmer : M5 ou M6) |
+| `qr_pcd`, `qr_d`, `qr_n` | 70 mm, 5,5 mm, 6 | Trous du QR Moza 70 mm (diamètre de vis à confirmer : M5 ou M6) |
 | `h_entretoise` | 8 mm | Hauteur des entretoises plaque → PCB |
 | `t_pcb` | 1,6 mm | Épaisseur du PCB |
 
@@ -23,7 +23,7 @@ Plaque : 300 × 164 mm hors tout (oreilles comprises). Les poignées se vissent 
 
 ## Empilement (de l'avant vers l'arrière)
 
-Façade ASA → PCB principal (une seule carte, qui monte dans les oreilles jusqu'aux molettes MAP / CRTL et contourne les passages des doigts) → entretoises → plaque alu 4 mm → quick release Moza RS07.
+Façade ASA → PCB principal (une seule carte, qui monte dans les oreilles jusqu'aux molettes MAP / CRTL et contourne les passages des doigts) → entretoises → plaque alu 4 mm → QR Moza 70 mm.
 
 Les positions données sont celles des **composants électriques** (encodeurs, switchs), pas des molettes qu'on touche.
 
@@ -102,13 +102,13 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 
 ## Reste à faire en CAO
 
-1. ~~Palettes~~ : fait (voir plus bas). Reste à vérifier le dégagement avec le moyeu du QR RS07 et dessiner les cartes Hall dans KiCad.
+1. ~~Palettes~~ : fait (voir plus bas). Reste à vérifier le dégagement avec le QR Moza et dessiner les cartes Hall dans KiCad.
 2. ~~Fixations~~ : façade ↔ dos et poignées ↔ plaque faites (voir plus bas).
 3. ~~Molettes~~ : faites (voir plus bas). Cotes de l'encodeur EC10E à vérifier sur pièce.
 4. ~~Capuchons des switchs 7 directions~~ : faits (voir plus bas).
 5. ~~Capuchons des boutons~~ : faits (voir plus bas). Pictogrammes encore à définir.
 6. ~~Maintien de l'écran 5″~~ : fait (voir plus bas).
-7. Arrière : sortie du câble spiralé + serre-câble, encombrement du moyeu QR Moza RS07.
+7. Arrière : sortie du câble spiralé + serre-câble, encombrement du QR Moza 70 mm.
 8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
 9. Contrôle des interférences, surplombs, export STL par pièce.
 10. Export vers KiCad : contour du PCB et positions des composants.

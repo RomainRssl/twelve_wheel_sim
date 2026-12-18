@@ -15,7 +15,7 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 - 14 LED de régime au-dessus de l'écran + 3 LED de chaque côté
 - Écran VoCore 5″ non tactile piloté par SimHub
 - Liaison PC par un seul câble USB-C spiralé (hub USB intégré au PCB)
-- Montage sur base Moza R25 Ultra via l'adaptateur quick release Moza RS07
+- Montage sur base Moza R25 Ultra via le quick release Moza 70 mm (QR Moza, réf. constructeur RS07)
 
 ## Décisions prises
 
@@ -28,7 +28,7 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 | Commandes | Celles du GSI ; switchs 7 directions à la place des molettes FUEL et OPT | 17/12/2026 |
 | Écran | VoCore 5″, non tactile | 17/12/2026 |
 | LED des potards | Anneau de 12 LED autour de chaque encodeur | 17/12/2026 |
-| Quick release | Moza RS07 (compatible R25 Ultra) | 17/12/2026 |
+| Quick release | QR Moza 70 mm, réf. RS07 (compatible toutes bases Moza) | 17/12/2026 |
 | Microcontrôleur | ESP32-S3-WROOM-1-N8 | 17/12/2026 |
 
 ## Construire le volant

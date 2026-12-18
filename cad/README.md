@@ -222,3 +222,20 @@ L'écran (119,3 × 68,7 × 3,6) a une dalle en verre de 0,2 mm très fragile, sa
 - **Fiche** (`Fiche_USB_C`) : fiche droite du câble spiralé. Le surmoulage de 12,3 × 6,5 × 20 arrive au ras du dos.
 - **Serre-câble** (`Serre_cable`, PETG-CF) : un capot de 18 × 13 × 24 mm, avec une semelle de 34 × 13 et des congés partout. Il coiffe le surmoulage et le câble sort par un trou Ø 4,8 au fond. Il est ouvert côté QR, pour l'enfiler une fois la fiche branchée, puis il est vissé par 2 vis M3 × 10 en (±13 ; 55), à travers le dos, dans la plaque alu taraudée. Une traction sur le câble est reprise par le capot et la plaque, pas par la prise soudée au PCB.
 - **À vérifier** : le surmoulage du câble choisi doit faire au plus 12,3 × 6,5 mm. Sinon, il suffit d'agrandir le logement du capot (13,3 × 7,3).
+
+## Vue éclatée
+
+![Vue éclatée, de face](vue_eclatee_avant.png)
+![Vue éclatée, de l'autre côté](vue_eclatee_arriere.png)
+
+De haut en bas :
+- potards, cadre d'écran, capuchons et diffuseurs ;
+- panneau des encodeurs, puis façade ;
+- joint, écran VoCore, mousse et bride ;
+- PCB avec ses composants et les paliers des molettes ;
+- entretoises, plaque alu, dos imprimé ;
+- fiche USB-C et serre-câble, puis QR Moza.
+
+Les poignées sont écartées sur les côtés et les ensembles de palettes en dessous.
+
+La vue est obtenue en déplaçant temporairement les corps (`solid.move`), puis en supprimant ces déplacements : le fichier `.sc` reste assemblé.

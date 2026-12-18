@@ -4,14 +4,29 @@ La liste complète et à jour est dans le fichier Excel **[nomenclature.xlsx](no
 
 | Onglet | Contenu |
 |---|---|
-| Résumé | Coût total par catégorie, taux de change USD → EUR à ajuster, légende |
-| Nomenclature | Chaque composant : référence fabricant, référence fournisseur (LCSC…), quantité par volant, quantité à commander, prix, statut, lien |
+| Résumé | Coût par volant pour 1 à 5 volants, dépense totale, infos importantes (minimums, frais fixes, taxes), taux de change USD → EUR à ajuster, légende |
+| Nomenclature | Chaque composant : références, quantité par volant, lot, commande minimum, prix, frais fixes, statut, coût par volant pour 1 à 5 volants, lien |
+| Quantités à acheter | Nombre de pièces à commander pour 1 à 5 volants (minimums et lots compris) |
 | Pièces imprimées | Liste des pièces à imprimer et leur matériau |
 | Outillage | Buse acier trempé, fer à inserts, carte de dev… (non compté dans le total) |
 
 Chaque ligne a un statut : **Validé** (référence et prix vérifiés), **À confirmer** (référence choisie, à valider avec le schéma KiCad ou la CAO), **Estimation** (pas encore de référence précise).
 
-Prix relevés le 18/12/2026 : environ **341 € pour un volant** (les frais JLCPCB répartis sur les 5 cartes : ≈ 79 $ la carte principale assemblée, ≈ 20 $ le jeu de 6 cartes de palettes), et **708 € pour la commande complète** (5 PCB principaux et 30 cartes de palettes assemblés, donc de quoi faire 5 volants électroniquement), hors frais de port, hors outillage. La partie électronique vient du devis JLCPCB réel du 18/12/2026 : 396,54 $ hors livraison pour 5 cartes assemblées des deux côtés.
+Le coût dépend du nombre de volants fabriqués d'un coup, à cause des minimums de commande et des frais fixes (prix au 18/12/2026, hors TVA et dédouanement, hors outillage) :
+
+| Volants fabriqués | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Coût par volant | ≈ 621 € | ≈ 405 € | ≈ 348 € | ≈ 322 € | ≈ 305 € |
+| Dépense totale | ≈ 621 € | ≈ 811 € | ≈ 1 045 € | ≈ 1 289 € | ≈ 1 523 € |
+
+Ce qui pèse pour un seul volant :
+
+- JLCPCB assemble au minimum 2 cartes principales, avec ≈ 169 $ de frais fixes par commande (ingénierie, pochoir, mise en route). Devis réels : 259,73 $ pour 2 cartes, 396,54 $ pour 5 (3 et 4 sont interpolés).
+- Les cartes des palettes coûtent 99,22 $ quel que soit le nombre de volants : 60 cartes assemblées au minimum, de quoi équiper 10 volants.
+- Ports à payer une fois par commande : JLCPCB (≈ 40 $, estimation), plaque alu (25,90 $), écran VoCore (10 $).
+- Lots : inserts M3 et vis M2 par 100, filament par bobine.
+
+L'onglet « Quantités à acheter » du fichier Excel donne, pour 1 à 5 volants, le nombre exact de chaque pièce à commander.
 
 La liste détaillée des composants posés sur le PCB (BOM et CPL pour JLCPCB) est dans [`hardware/fabrication/jlcpcb/`](../hardware/fabrication/).
 
@@ -19,7 +34,7 @@ Les petites cartes des capteurs Hall des palettes sont un projet KiCad à part :
 
 ## Mécanique et quincaillerie : à quoi sert chaque pièce
 
-Environ 134 € pour un volant (145 € à la commande, à cause des sachets et des lots).
+Environ 145 € pour un seul volant, 114 € par volant si on en fait 5 (port de la plaque et sachets partagés).
 
 | Pièce | Où elle va | Prix | Statut |
 |---|---|---|---|

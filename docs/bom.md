@@ -22,7 +22,7 @@ Environ 134 € pour un volant (145 € à la commande, à cause des sachets et 
 | Pièce | Où elle va | Prix | Statut |
 |---|---|---|---|
 | QR Moza 70 mm (RS07) | Sous la plaque alu, 6 vis M5 : fixe le volant sur la base R25 Ultra | 59 € | Prix réel |
-| Plaque alu 4 mm | Squelette du volant : reçoit le QR, les poignées, les supports de palettes et la façade | ≈ 42 $ (≈ 38 €) port compris | Devis JLCCNC en cours |
+| Plaque alu 4 mm | Squelette du volant : reçoit le QR, les poignées, les supports de palettes et la façade | ≈ 42 $ (≈ 38 €) port compris | Prix approximatif JLCCNC |
 | Vis M3 inox (assortiment) | Façade, supports de palettes, poignées, serre-câble | 12 € | Estimation |
 | Inserts laiton M3 | Noyés à chaud dans les pièces imprimées démontables | 3 € (sachet de 100 : 11 $) | Prix réel |
 | Vis M5 | Plaque ↔ QR Moza | 1,80 € | Peut-être fournies avec le QR |
@@ -41,4 +41,4 @@ Fichiers dans [`cad/plaque_alu/`](../cad/plaque_alu/) : `plaque_alu_4mm.step` (p
 
 - 293,5 × 161,7 × 4 mm, environ 325 g en aluminium.
 - Trous : 26 × Ø 2,5 à tarauder M3 (supports de palettes, poignées, serre-câble), 19 × Ø 3,4 (vis de façade), 6 × Ø 3,2, 6 × Ø 5,5 (QR Moza), 2 × Ø 6, et les lumières de 8 mm.
-- Devis JLCCNC du 18/12/2026, aluminium 5052 brut : 10,89 $ la découpe seule. Le taraudage passe en devis manuel (2 à 4 h après envoi). Port DHL : 25,90 $.
+- Prix approximatif relevé sur JLCCNC le 18/12/2026, aluminium 5052 brut : 10,89 $ la découpe, taraudage estimé à environ 5 $ (JLCCNC ne le chiffre qu'après commande), port DHL 25,90 $. Aucune commande passée.

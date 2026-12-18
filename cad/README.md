@@ -107,7 +107,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 3. ~~Molettes~~ : faites (voir plus bas). Cotes de l'encodeur EC10E à vérifier sur pièce.
 4. ~~Capuchons des switchs 7 directions~~ : faits (voir plus bas).
 5. ~~Capuchons des boutons~~ : faits (voir plus bas). Pictogrammes encore à définir.
-6. Maintien de l'écran 5″.
+6. ~~Maintien de l'écran 5″~~ : fait (voir plus bas).
 7. Arrière : sortie du câble spiralé + serre-câble, encombrement du moyeu QR Moza RS07.
 8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
 9. Contrôle des interférences, surplombs, export STL par pièce.
@@ -197,3 +197,18 @@ Capuchons en PETG transparent, rétroéclairés par la LED SK6812 placée sous c
 - **Poussoir** : téton central Ø 2,5 qui appuie sur le bouton tactile SKRPACE010.
 - **Façade** : trous ramenés de Ø 12,4 à Ø 11,6 (0,3 mm de jeu par côté), avec un chanfrein de 0,4 mm.
 - **Pictogrammes** : à définir. Ils peuvent être gravés dans la cuvette, ou peints puis grattés pour laisser passer la lumière.
+
+## Maintien de l'écran VoCore 5″
+
+![Maintien de l'écran, vu de dessous](maintien_ecran.png)
+
+L'écran (119,3 × 68,7 × 3,6) a une dalle en verre de 0,2 mm très fragile, sans trou de fixation. VoCore recommande de ne jamais appuyer sur la dalle : il est donc pris en sandwich entre deux cadres de mousse.
+
+- **Fenêtre** : 109,6 × 61,6 dans la façade, exactement la zone active annoncée par VoCore.
+- **Position** : écran remonté à z 16,9 → 20,5, contre la façade.
+- **Joint avant** (`Joint_ecran`) : mousse adhésive de 0,5 mm (z 20,5 → 21), cadre de 119,3 × 68,7 avec une fenêtre de 111,6 × 63,6. Il cache le bord de la dalle et amortit.
+- **Centrage** : 3 rebords de 1,3 mm sous la façade (haut, gauche, droite) avec 0,3 mm de jeu. En bas, c'est le bord du panneau des encodeurs qui tient l'écran.
+- **Bride arrière** (`Bride_ecran`, PETG-CF) : cadre de 1,5 mm (z 14,9 → 16,4) avec une fenêtre de 113 × 60. Ses 4 oreilles sont vissées en M2 × 6 autotaraudeuses dans 4 bossages Ø 6 de la façade, en (±63,5 ; −1,5) et (±63,5 ; 65,5). Une mousse de 0,5 mm (`Mousse_ecran`) fait le ressort entre la bride et l'écran. La bride est dégagée sur 98 mm en haut pour laisser passer les cloisons des LEDs rev.
+- **Carte et câble** : la fenêtre de la bride laisse la place à la carte MPRO et à la sortie USB-C. La position exacte du connecteur reste à vérifier sur la pièce ou sur le STEP de VoCore.
+- **Switchs 7 directions** : leurs volumes de repère ont été corrigés (boîtier 13 × 13 × 6 et tige Ø 4) pour ne plus traverser la façade.
+- **Montage** : façade retournée, poser le joint avant, l'écran, la mousse arrière, puis visser la bride, avant de mettre le PCB.

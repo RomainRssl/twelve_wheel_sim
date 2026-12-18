@@ -81,8 +81,8 @@ Conseils :
     - Coller un aimant Ø 5 × 2 dans chaque palette, toujours le même pôle vers le capteur.
     - Clac magnétique (vitesses et fonction) : coller un aimant Ø 8 × 3 sous chaque palette et un autre dans le pont du support, pôles opposés (ils doivent s'attirer). Coller un patin de 0,5 mm sur le pont.
     - Coller les 6 cartes Hall sous les tablettes des supports et passer les fils par les trous Ø 6 du dos.
-    - Visser chaque support avec 8 vis M3 × 10.
-    - Placer les ressorts, présenter les 3 palettes dans leurs fentes, enfiler la tige M3 et serrer les écrous nylstop sans bloquer la rotation.
+    - Visser chaque support avec 8 vis M3 × 8.
+    - Placer le ressort des embrayages, présenter les 3 palettes dans leurs fentes, enfiler la tige M3 et serrer les écrous nylstop sans bloquer la rotation. Vis des supports : M3 × 8.
 13. **Câble** : brancher le câble USB-C spiralé et le passer dans le serre-câble. 🚧
 
 ## 6. Mise en route

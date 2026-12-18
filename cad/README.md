@@ -114,16 +114,16 @@ Chaque côté porte 3 palettes sur un même support imprimé et un même axe (x 
 
 | Palette | Usage | Plan de la lame | Bout de palette | Course en bout |
 |---|---|---|---|---|
-| `Palette_Vit_*` | Vitesses | z −32 → −27 | x ±146 | **5 mm** |
+| `Palette_Vit_*` | Vitesses (contour en arcs, arêtes arrondies R1,5) | z −32 → −27 | x ±146 | **5 mm** |
 | `Palette_Emb_*` | Embrayages (analogiques) | z −38 → −33 | x ±140 | **10 mm** |
 | `Palette_FN_*` | Fonction | z −32 → −27 | x ±112 | **4 mm** |
 
 Aucun fabricant (Fanatec, Simagic, Asetek, Ascher) ne publie la course de ses palettes : ces valeurs sont des cibles. Les butées sont imprimées dans le support, donc il suffit de les limer ou de les recharger pour ajuster.
 
 - **Pivot** : une tige filetée M3 inox de 125 mm par côté (trou Ø 3,1 dans le support, Ø 3,2 dans les moyeux Ø 10), tenue par des écrous nylstop.
-- **Support** (`Support_palettes_G/D`) : semelle 26 × 120 × 4 mm et âme de 10 mm, profonde de 45 mm. 8 vis M3 × 10 traversent le dos et se vissent dans la plaque alu, taraudée M3 (perçage Ø 2,5). Les tablettes du haut portent les capteurs, les ressorts et les butées de fin de course.
+- **Support** (`Support_palettes_G/D`) : une âme profilée (semelle 28 mm, transitions arrondies, bas en demi-cercle autour de l'axe), un toit continu à coins arrondis R5 au-dessus des vitesses et de la fonction, une tablette arrondie pour l'embrayage, des ponts en U pour le clac. Congés de 1 à 1,5 mm sur les arêtes visibles et sur les bords des fentes. Fixation : 8 vis M3 × 8, posées sur des lamages plats, qui se vissent dans la plaque alu taraudée M3 (perçage Ø 2,5).
 - **Repos** : embrayages poussés par leur ressort jusqu'à ce que l'ergot du moyeu touche le plafond de la fente ; vitesses et fonction tenues par le clac magnétique (voir plus bas).
-- **Ressorts** : Ø 5 mm, longueur libre 10 mm pour les vitesses et la fonction (logés à 8 mm), 14 mm pour les embrayages (logés à 11,6 mm).
+- **Ressorts** : seulement sur les embrayages. Ø 5 mm, longueur libre 14 mm, logés à 11,6 mm.
 - **Capteurs** : **DRV5055A4** (±169 mT) sur une carte de 11 × 10 mm collée sous la tablette, aimant Ø 5 × 2 N52 noyé dans la palette. La version A1 saturait à ces distances.
   - Vitesses et fonction : aimant à 11,5 mm du pivot, 3,3 mm sous le capteur au repos. Environ 80 → 110 mT, à lire par seuil.
   - Embrayages : aimant à 35 mm du pivot, 6,9 mm sous le capteur au repos, 2,5 mm en fin de course. Environ 17 → 120 mT, soit à peu près 1 000 pas d'ADC exploitables.
@@ -139,8 +139,8 @@ Le principe est celui des modules du commerce : une paire d'aimants Ø 8 × 3 N5
 - **Aimant fixe** (`Aimant_clac_fixe_*`) : dans un pont du support sous la palette, relié à l'âme par deux bras. Les pôles des deux aimants sont opposés : ils s'attirent.
 - **Repos** : la palette vient sur le pont, avec 0,5 mm entre les faces. On y colle un patin silicone ou feutre de 0,5 mm, qui sert de butée et coupe le bruit.
 - **En butée de fin de course** : l'écart entre aimants monte à environ 1,7 mm pour les vitesses et 2 mm pour la fonction. L'attraction chute nettement, d'où l'effet « clac », mais reste assez forte pour ramener la palette.
-- **Ressort** : facultatif sur ces palettes. Le logement est conservé, on peut en ajouter un pour durcir le retour.
-- **Réglage** : si c'est trop dur, patin plus épais ou aimants Ø 6. Si c'est trop mou, patin plus fin ou ressort en plus.
+- **Ressort** : aucun sur ces palettes, le retour est entièrement magnétique.
+- **Réglage** : si c'est trop dur, patin plus épais ou aimants Ø 6. Si c'est trop mou, patin plus fin ou aimants Ø 8 × 4.
 - **Capteur Hall** : les aimants du clac ajoutent un champ fixe près du capteur. Ce n'est pas gênant, puisque les vitesses et la fonction sont lues par seuil, mais il faudra calibrer le seuil une fois monté.
 
 ## Fixation façade ↔ dos

@@ -16,23 +16,23 @@ Le coût dépend du nombre de volants fabriqués d'un coup, à cause des minimum
 
 | Volants fabriqués | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
-| Coût par volant | ≈ 621 € | ≈ 405 € | ≈ 376 € | ≈ 332 € | ≈ 305 € |
-| Dépense totale | ≈ 621 € | ≈ 811 € | ≈ 1 127 € | ≈ 1 330 € | ≈ 1 523 € |
+| Coût par volant | ≈ 582 € | ≈ 386 € | ≈ 383 € | ≈ 338 € | ≈ 321 € |
+| Dépense totale | ≈ 582 € | ≈ 772 € | ≈ 1 149 € | ≈ 1 352 € | ≈ 1 606 € |
 
 **Choix retenu (18/12/2026) : 2 cartes principales assemblées + 3 nues, 259,73 $ hors port.** Ça couvre 1 ou 2 volants ; les 3 PCB nus restent en réserve.
 
 Ce qui pèse pour un seul volant :
 
 - Les PCB principaux se commandent par 5 chez JLCPCB, avec ≈ 169 $ de frais fixes par commande (ingénierie, pochoir, mise en route). Deux devis réels : 2 assemblés + 3 nus pour 259,73 $ (pour 1 ou 2 volants) et 5 assemblés pour 396,54 $ (pour 3, 4 ou 5 volants). La dépense PCB est donc la même pour 1 et 2 volants, et la même pour 3, 4 et 5.
-- Les cartes des palettes coûtent 99,22 $ quel que soit le nombre de volants : 60 cartes assemblées au minimum, de quoi équiper 10 volants.
-- Ports à payer une fois par commande : JLCPCB (≈ 40 $, estimation), plaque alu (25,90 $), écran VoCore (10 $).
+- Cartes des palettes : 68,40 $ pour 12 cartes assemblées + 18 nues (panneaux de 6), de quoi équiper 2 volants. Au-delà, à rechiffrer.
+- Ports à payer une fois par commande : JLCPCB (≈ 41 $ en FedEx pour ≈ 2,9 kg), plaque alu (12,02 $ en envoi standard 10-12 jours), écran VoCore (10 $).
 - Lots : inserts M3 et vis M2 par 100, filament par bobine.
 
 L'onglet « Quantités à acheter » du fichier Excel donne, pour 1 à 5 volants, le nombre exact de chaque pièce à commander.
 
 La liste détaillée des composants posés sur le PCB (BOM et CPL pour JLCPCB) est dans [`hardware/fabrication/jlcpcb/`](../hardware/fabrication/).
 
-Les petites cartes des capteurs Hall des palettes sont un projet KiCad à part : [`hardware/carte_hall/`](../hardware/carte_hall/README.md). Devis JLCPCB du 18/12/2026 : 99,22 $ hors livraison pour 5 panneaux de 30 cartes, dont 2 panneaux assemblés (60 cartes prêtes, 30 nécessaires), soit environ 19,84 $ par volant. Le capteur DRV5055 est compté dans ce prix.
+Les petites cartes des capteurs Hall des palettes sont un projet KiCad à part : [`hardware/carte_hall/`](../hardware/carte_hall/README.md). Devis JLCPCB refait le 18/12/2026 : 68,40 $ hors livraison pour 5 panneaux de 6 cartes, dont 2 panneaux assemblés (12 cartes prêtes, de quoi faire 2 volants). Le capteur DRV5055 est compté dans ce prix.
 
 ## Mécanique et quincaillerie : à quoi sert chaque pièce
 

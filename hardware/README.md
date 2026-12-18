@@ -35,6 +35,6 @@ Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes repr
 - ~~Dossier JLCPCB~~ : fait le 18/12/2026, dans [`fabrication/`](fabrication/README.md) (Gerber, BOM, CPL). Devis obtenu : 396,54 $ hors livraison pour 5 cartes assemblées.
 - ~~Vérifications sur fiches techniques~~ : brochage du CH334P et empreinte des EC10E (ordre A-B-C, perçages) conformes.
 - Commander, en activant « Confirm Parts Placement » pour valider l'orientation des LEDs avant soudure.
-- ~~Dessiner les 6 petites cartes des capteurs Hall des palettes~~ : fait le 18/12/2026, voir [carte_hall/](carte_hall/README.md). Devis : 99,22 $ pour 60 cartes assemblées (2 panneaux de 30) + 90 cartes nues. Aucune commande passée.
+- ~~Dessiner les 6 petites cartes des capteurs Hall des palettes~~ : fait le 18/12/2026, voir [carte_hall/](carte_hall/README.md). Devis : 68,40 $ pour 12 cartes assemblées (2 panneaux de 6) + 18 cartes nues. Aucune commande passée.
 
 Le contour du PCB et la position des commandes viennent de la CAO (`cad/`) : voir [cao/README.md](cao/README.md). On y trouve une carte KiCad de départ, le CSV de placement, un script de placement automatique et le DXF du contour.

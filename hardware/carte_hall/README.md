@@ -25,13 +25,15 @@ ERC : 0 erreur. DRC : 0 erreur, 0 liaison manquante (seulement des avertissement
 - `carte_hall.kicad_pro`, `.kicad_sch`, `.kicad_pcb` et la bibliothèque `carte_hall.pretty/` (empreinte `Fils_3_SMD`).
 - `fabrication/jlcpcb/` : Gerber (`carte_hall_gerbers.zip`), BOM et CPL pour l'assemblage JLCPCB.
 
-## Fabrication (devis du 18/12/2026, aucune commande passée)
+## Fabrication (devis refait le 18/12/2026, aucune commande passée)
 
-- Mise en panneau par JLCPCB : 5 colonnes × 6 rangées = 30 cartes par panneau, découpe en V, bords de 8 mm sur les 4 côtés (panneau d'environ 70 × 75 mm, le minimum pour l'assemblage est 70 × 70 mm).
-- 5 panneaux (minimum de commande, 150 PCB), dont 2 assemblés (60 cartes avec U1 et C1 soudés).
-- PCB : 21,64 $ (dont 15,04 $ de frais de découpe en V pour petites cartes).
-- Assemblage « Standard » : 77,58 $ (mise en route 25,75 $, pochoir 8,27 $, composants 39,40 $, chargement 3,10 $, soudure 0,56 $, emballage 0,50 $).
-- **Total : 99,22 $ hors livraison**, soit environ 19,84 $ par volant si on en fait 5. Livraison à part (environ 22 $ en DHL, ou groupée avec la commande du PCB principal).
+- Mise en panneau par JLCPCB : 3 colonnes × 2 rangées = 6 cartes par panneau, 10 mm entre les rangées, bords de 20 mm sur les 4 côtés (panneau de 73 × 70 mm : l'assemblage exige au moins 70 × 70 mm).
+- 5 panneaux (minimum de commande, 30 PCB), dont 2 assemblés : 12 cartes avec U1 et C1 soudés, de quoi faire 2 volants. Les 18 autres sont livrées nues.
+- PCB : 21,54 $ (dont 15,04 $ de frais de découpe en V pour petites cartes).
+- Assemblage « Standard » : 46,86 $ (mise en route 25,75 $, pochoir 8,27 $, composants 9,09 $, chargement 3,10 $, soudure 0,15 $, emballage 0,50 $).
+- **Total : 68,40 $ hors livraison**, expédié dans le même colis que le PCB principal.
+
+Premier devis (panneaux de 30, 60 cartes assemblées) : 99,22 $, abandonné car trop de cartes pour 2 volants.
 
 Variante moins chère si on soude soi-même : PCB nus seulement (21,64 $) + 30 capteurs et 30 condensateurs achetés chez LCSC (environ 18 $), mais le SOT-23 se soude à la loupe.
 

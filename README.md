@@ -8,6 +8,23 @@ Volant de simracing type formule, fait maison : PCB KiCad assemblé par JLCPCB, 
 
 Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après une première étude façon Moza FSR V2), avec un écran 5″ et des anneaux de LED autour des encodeurs.
 
+## Aperçu
+
+![Volant Twelve Wheel Sim, vue de face](images/apercu_face.png)
+
+| Vue 3/4 | Vue éclatée |
+|---|---|
+| ![Vue 3/4](images/apercu_iso.png) | ![Vue éclatée de face](images/vue_eclatee_avant.png) |
+
+<details>
+<summary>Vue éclatée de l'autre côté</summary>
+
+![Vue éclatée, de l'autre côté](images/vue_eclatee_arriere.png)
+
+</details>
+
+*Rendus de la CAO SolidCraft du 18/12/2026, susceptibles d'évoluer. Le détail de chaque pièce est dans [cad/README.md](cad/README.md).*
+
 ## Objectifs de la v1
 
 - Commandes du GSI Hyper P1 : 12 boutons rétroéclairés, 5 encodeurs à clic (BIAS, B BOX, SCRL, TC1, TC2), 3 switchs 7 directions (FUEL, OPT, MULTI), 4 molettes au pouce (MAP, CRTL, SET, PAGE), 6 palettes à capteur Hall

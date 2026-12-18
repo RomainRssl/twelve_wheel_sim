@@ -64,9 +64,9 @@ Lignes ROW0-5 = GPA0-5 (sorties), colonnes COL0-5 = GPB0-5 (entrées, pull-ups i
 | ROW2 | FUEL (SW13) A | B | C | D | appui | clic ENC1 |
 | ROW3 | OPT (SW14) A | B | C | D | appui | clic ENC2 |
 | ROW4 | MULTI (SW15) A | B | C | D | appui | clic ENC3 |
-| ROW5 | clic ENC4 | clic ENC5 | clic SET (SW18) | clic PAGE (SW19) | clic MAP (SW20) | clic CRTL (SW21) |
+| ROW5 | clic ENC4 | clic ENC5 | libre | libre | libre | libre |
 
-Les molettes SET, PAGE, MAP et CRTL (Alps EC10E1220501) n'ont pas de poussoir intégré : le clic se fait comme sur une molette de souris. L'axe de la roue traverse l'encodeur (axe creux) d'un côté et repose de l'autre dans un berceau à ressort qui appuie sur un bouton SKRPACE010 (SW18-21) quand on enfonce la roue.
+Les molettes SET, PAGE, MAP et CRTL (Alps EC10E1220501) n'ont pas de clic : les 4 emplacements de ROW5 restent libres.
 
 ### MCP23017 n° 2 (U7, adresse 0x21) : molettes
 

@@ -24,13 +24,12 @@ Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes repr
 | Empreinte | Pièce | À vérifier sur la pièce reçue |
 |---|---|---|
 | `ALPS_RKJXT1F42001` | switch 7 directions (10 broches + ergot non métallisé) | correspondance A / B / C / D avec le sens du capuchon |
-| `ALPS_EC10E1220501` | molettes SET, PAGE, MAP, CRTL (clic par bouton séparé SW18-21) | ordre A-B-C et côté de la roue |
+| `ALPS_EC10E1220501` | molettes SET, PAGE, MAP, CRTL (sans clic) | ordre A-B-C et côté de la roue |
 | `ALPS_SKRPACE010` | 12 boutons CMS (pastilles 1-2 et 3-4 reliées) | — |
 | `BOSSIE_BX-TYPE-C-MLT16P_Vertical` | USB-C d'entrée vertical (J1) | pattes de blindage prévues pour un PCB de 0,8 mm : elles ne traversent pas un 1,6 mm, à souder côté pastilles |
 
 ## Reste à faire
 
-- CAO : berceau à ressort des 4 molettes (axe côté opposé à l'encodeur) appuyant sur les boutons SW18-21, et position de ces boutons sur le PCB.
 - Mise à jour du PCB depuis le schéma, placement (voir `cao/`), routage, DRC.
 - `production/` : Gerber, BOM et CPL pour JLCPCB.
 

@@ -90,7 +90,7 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 ## Reste à faire en CAO
 
 1. ~~Palettes~~ : fait (voir plus bas). Reste à vérifier le dégagement avec le moyeu du QR RS07 et dessiner les cartes Hall dans KiCad.
-2. Fixations : façade ↔ dos (inserts M3), poignées ↔ dos/plaque (conversion des maillages en solides).
+2. Fixations : ~~façade ↔ dos~~ fait (voir plus bas) ; poignées ↔ dos/plaque à faire avec le redessin des poignées.
 3. Molettes MAP/CRTL et SET/PAGE : roues crantées, axes, support des encodeurs couchés.
 4. Capuchons des switchs 7 directions (FUEL, OPT, MULTI).
 5. Capuchons des boutons : forme finale, pictogrammes, guidage.
@@ -142,3 +142,12 @@ Le principe est celui des modules du commerce : une paire d'aimants Ø 8 × 3 N5
 - **Ressort** : facultatif sur ces palettes. Le logement est conservé, on peut en ajouter un pour durcir le retour.
 - **Réglage** : si c'est trop dur, patin plus épais ou aimants Ø 6. Si c'est trop mou, patin plus fin ou ressort en plus.
 - **Capteur Hall** : les aimants du clac ajoutent un champ fixe près du capteur. Ce n'est pas gênant, puisque les vitesses et la fonction sont lues par seuil, mais il faudra calibrer le seuil une fois monté.
+
+## Fixation façade ↔ dos
+
+![Positions des 17 bossages](bossages_facade.png)
+
+- 17 bossages Ø 10 × 7,5 mm sous la façade (z 4 → 11,5), accolés à la paroi de 2 mm, à 6,5 mm du bord. Ils sont répartis tous les 50 mm environ, en évitant les entretoises, les LEDs montées sous le PCB, les passages de fils et la sortie du câble. Le haut des bossages reste à 0,5 mm sous le PCB.
+- Chaque bossage reçoit un insert laiton M3 × 5,7 (trou Ø 4,0 × 6), posé au fer par le dessous avant le montage.
+- Les vis M3 × 10 à tête bombée (ISO 7380) arrivent par l'arrière. Elles passent un lamage Ø 6,5 dans le dos, puis un trou Ø 3,4 dans la plaque alu. La tête appuie sur l'alu : la plaque est serrée entre la façade et le dos.
+- Contrôle d'interférences : rien de nouveau. Il reste les roues des molettes SET et PAGE qui touchent la façade, un défaut déjà présent qui sera traité avec les molettes.

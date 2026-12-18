@@ -70,7 +70,7 @@ Conseils :
 3. **Entretoises** : visser les 6 entretoises sur la plaque.
 4. **Écran** : mettre en place l'écran VoCore 5″ et son maintien. 🚧
 5. **PCB** : poser le PCB sur les entretoises, raccorder l'écran au port USB du hub. 🚧
-6. **Façade** : poser la façade sur le dos et visser dans les inserts. 🚧
+6. **Façade** : poser les 17 inserts M3 au fer dans les bossages sous la façade. Poser la façade sur le dos, puis visser par l'arrière avec 17 vis M3 × 10 à tête bombée : elles traversent le dos et la plaque alu.
 7. **Panneau des encodeurs, cadre d'écran** : mettre en place. 🚧
 8. **Diffuseurs et pastilles** : insérer les anneaux diffuseurs autour des encodeurs et les pastilles dans les trous de LEDs.
 9. **Capuchons et potards** : clipser les 12 capuchons de boutons, monter les 5 potards sur les axes des encodeurs, les capuchons des switchs 7 directions.

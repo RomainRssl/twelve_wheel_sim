@@ -64,7 +64,9 @@ Lignes ROW0-5 = GPA0-5 (sorties), colonnes COL0-5 = GPB0-5 (entrées, pull-ups i
 | ROW2 | FUEL (SW13) A | B | C | D | appui | clic ENC1 |
 | ROW3 | OPT (SW14) A | B | C | D | appui | clic ENC2 |
 | ROW4 | MULTI (SW15) A | B | C | D | appui | clic ENC3 |
-| ROW5 | clic ENC4 | clic ENC5 | clic SET | clic PAGE | clic MAP | clic CRTL |
+| ROW5 | clic ENC4 | clic ENC5 | libre | libre | libre | libre |
+
+Les molettes SET, PAGE, MAP et CRTL (Alps EC10E1220501) n'ont pas de poussoir : les 4 emplacements de ROW5 restent libres (diodes non montées).
 
 ### MCP23017 n° 2 (U7, adresse 0x21) : molettes
 

@@ -17,9 +17,19 @@ Brochage détaillé : [docs/architecture.md](../docs/architecture.md). Les compo
 
 Symboles maison dans `kicad/twelve_wheel.kicad_sym` : CH334P et RKJXT1F42001.
 
+## Empreintes maison (`kicad/twelve_wheel.pretty`)
+
+Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes reprises des plans Alps (« Mounting Hole / Land Dimensions ») et du plan Bossie.
+
+| Empreinte | Pièce | À vérifier sur la pièce reçue |
+|---|---|---|
+| `ALPS_RKJXT1F42001` | switch 7 directions (10 broches + ergot non métallisé) | correspondance A / B / C / D avec le sens du capuchon |
+| `ALPS_EC10E1220501` | molettes SET, PAGE, MAP, CRTL (pas de poussoir) | ordre A-B-C et côté de la roue |
+| `ALPS_SKRPACE010` | 12 boutons CMS (pastilles 1-2 et 3-4 reliées) | — |
+| `BOSSIE_BX-TYPE-C-MLT16P_Vertical` | USB-C d'entrée vertical (J1) | pattes de blindage prévues pour un PCB de 0,8 mm : elles ne traversent pas un 1,6 mm, à souder côté pastilles |
+
 ## Reste à faire
 
-- Empreintes à créer : RKJXT1F42001, EC10E1220501, SKRPACE010, USB-C vertical BX-TYPE-C-MLT16P.
 - Mise à jour du PCB depuis le schéma, placement (voir `cao/`), routage, DRC.
 - `production/` : Gerber, BOM et CPL pour JLCPCB.
 

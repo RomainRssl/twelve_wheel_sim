@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "twelve_wheel") (type "KiCad") (uri "${KIPRJMOD}/twelve_wheel.pretty") (options "") (descr ""))
+)

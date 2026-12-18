@@ -4020,7 +4020,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "twelve_wheel:BOSSIE_BX-TYPE-C-MLT16P_Vertical"
 			(at 39.37 90.17 0)
 			(hide yes)
 			(effects

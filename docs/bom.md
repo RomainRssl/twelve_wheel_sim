@@ -16,12 +16,12 @@ Le coût dépend du nombre de volants fabriqués d'un coup, à cause des minimum
 
 | Volants fabriqués | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
-| Coût par volant | ≈ 621 € | ≈ 405 € | ≈ 348 € | ≈ 322 € | ≈ 305 € |
-| Dépense totale | ≈ 621 € | ≈ 811 € | ≈ 1 045 € | ≈ 1 289 € | ≈ 1 523 € |
+| Coût par volant | ≈ 621 € | ≈ 405 € | ≈ 376 € | ≈ 332 € | ≈ 305 € |
+| Dépense totale | ≈ 621 € | ≈ 811 € | ≈ 1 127 € | ≈ 1 330 € | ≈ 1 523 € |
 
 Ce qui pèse pour un seul volant :
 
-- JLCPCB assemble au minimum 2 cartes principales, avec ≈ 169 $ de frais fixes par commande (ingénierie, pochoir, mise en route). Devis réels : 259,73 $ pour 2 cartes, 396,54 $ pour 5 (3 et 4 sont interpolés).
+- Les PCB principaux se commandent par 5 chez JLCPCB, avec ≈ 169 $ de frais fixes par commande (ingénierie, pochoir, mise en route). Deux devis réels : 2 assemblés + 3 nus pour 259,73 $ (pour 1 ou 2 volants) et 5 assemblés pour 396,54 $ (pour 3, 4 ou 5 volants). La dépense PCB est donc la même pour 1 et 2 volants, et la même pour 3, 4 et 5.
 - Les cartes des palettes coûtent 99,22 $ quel que soit le nombre de volants : 60 cartes assemblées au minimum, de quoi équiper 10 volants.
 - Ports à payer une fois par commande : JLCPCB (≈ 40 $, estimation), plaque alu (25,90 $), écran VoCore (10 $).
 - Lots : inserts M3 et vis M2 par 100, filament par bobine.

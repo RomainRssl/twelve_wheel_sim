@@ -69,7 +69,7 @@ Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), pet
 - Contour lissé (coins arrondis tangents) et congé de 1,2 mm sur l'arête extérieure du dessus.
 - Panneau central séparé (zone des 5 encodeurs + MULTI), comme le panneau carbone du GSI, entouré d'un liseré de façade de 3 mm.
 - Cadre d'écran en relief de 2 mm autour de la fenêtre 109,6 × 61,6.
-- Ouvertures : Ø 26 encodeurs, Ø 12,4 boutons, Ø 17 switchs 7 directions (trous ronds, pour l'inclinaison et la rotation), 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).
+- Ouvertures : Ø 26 encodeurs, Ø 12,4 boutons, Ø 10 switchs 7 directions (trous ronds, pour l'inclinaison et la rotation), 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).
 - Boutons repositionnés sur les trous de la réplique : (∓102,1 ; 51,9), (∓81,7 ; 46,9), (∓71,5 ; 28,8), (∓70,1 ; −36,2), (∓65,7 ; −58,1), (∓52,1 ; −75,5).
 - PCB rogné de ~2 mm en haut des oreilles pour rester dans la coque.
 
@@ -181,6 +181,7 @@ Le principe est celui des modules du commerce : une paire d'aimants Ø 8 × 3 N5
 ![Capuchons des switchs](capuchons_switchs.png)
 
 - **Switch** : Alps RKJXT1F42001. Une seule tige gère les 4 directions, la poussée centrale et l'encodeur (30 crans). La tige s'incline de 9° maximum par direction.
-- **Capuchon** (`Capuchon_*`) : chapeau Ø 16 × 4,5 mm (z 26 → 30,5), soit 2 mm au-dessus de la façade, ce qui laisse la place pour s'incliner sans toucher. 24 stries pour la rotation, congé R1,5 sur le dessus, chanfrein de 0,5 mm dessous. Une cuvette Ø 11 de 0,6 mm accueille le pouce. 4 repères de direction et un point central sont gravés.
-- **Jupe** : Ø 13 descendant dans un trou rond Ø 17 de la façade (ou du panneau des encodeurs pour MULTI), avec 2 mm de jeu radial.
-- **Fixation** : alésage Ø 2,5 × 5 mm. La forme exacte de la tige du RKJXT (méplat, cannelures) n'est pas lisible sur la fiche technique ; l'alésage est à caler à la réception, comme pour les EC10E.
+- **Tête** : Ø 13 × 5 mm (z 28 → 33), 20 stries pour la rotation, congé R1,2 sur le dessus, chanfrein de 0,4 mm dessous. Une cuvette Ø 8,6 de 0,5 mm accueille le pouce. 4 repères de direction et un point central sont gravés.
+- **Tige** : Ø 6, visible sur 4 mm entre la façade et la tête, avec un congé R1 sous la tête. Elle traverse un trou rond Ø 10 avec 2 mm de jeu radial, assez pour l'inclinaison de 9°.
+- **Façade** : les anciennes découpes carrées de 13,5 mm sont rebouchées, il ne reste que le trou rond (dans le panneau des encodeurs pour MULTI).
+- **Fixation** : alésage Ø 2,5 × 6 mm. La forme exacte de la tige du RKJXT (méplat, cannelures) n'est pas lisible sur la fiche technique ; l'alésage est à caler à la réception, comme pour les EC10E.

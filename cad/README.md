@@ -256,3 +256,7 @@ Seules la façade et le dos dépassent du plateau de la Kobra S1 (301 mm de larg
 - **Pourquoi X = ±118** : c'est le seul endroit où la coupe ne traverse aucune commande. Elle passe entre le bouton G1 / D1 et le bossage en (±110 ; 58) d'un côté, et la molette MAP / CRTL de l'autre.
 - **Tenue** : la plaque alu reste d'une seule pièce (découpe laser), c'est elle qui porte tout. Chaque oreille de façade est vissée dessus par 2 vis M3 : le bossage existant en (±144,2 ; 45,7) et un nouveau en (±144 ; 57), avec un trou Ø 3,4 ajouté dans la plaque et un lamage dans le dos. Les oreilles du dos sont serrées par les mêmes vis. Le joint de la façade est en plus collé (époxy ou cyanoacrylate) pour un raccord propre.
 - **Autres pièces** : elles tiennent toutes sur le plateau (la plus grande, une poignée, fait 58 × 136 mm).
+
+![Fixation d'une oreille : oreille de façade en haut, plaque alu, oreille du dos, 2 vis M3](fixation_oreille.png)
+
+Empilement d'une oreille, de haut en bas : l'oreille de façade (avec ses 2 bossages et leurs inserts), la languette de la plaque alu qui dépasse sous l'oreille, l'oreille du dos, puis les 2 vis M3 × 10 qui remontent de l'arrière.

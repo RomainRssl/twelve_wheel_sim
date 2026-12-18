@@ -4373,7 +4373,63 @@
 		)
 		(uuid "a440d5c5-cddf-4e7e-a3c2-313f41e5baaa")
 	)
-	(text "Matrice 6 x 6 sur U6 (0x20) : lignes ROW0-5 = GPA0-5 (sorties, tirées à 0 une par une), colonnes COL0-5 = GPB0-5 (entrées, pull-ups internes).\nROW0 : SW1-6 | ROW1 : SW7-12 | ROW2-4 : switchs 7 directions SW13-15 (A, B, C, D, PUSH -> COL0-4) + clics ENC1-3 (COL5) | ROW5 : clics ENC4-5 (COL0-1), COL2-5 libres (les molettes EC10E n'ont pas de poussoir).\nU7 (0x21) : rotations des switchs 7 directions (GPA0-5) et molettes MAP / CRTL (GPB0-3), pull-ups internes.\nGPA7 / GPB7 non utilisés (sorties seules sur le MCP23017 récent). INTA des deux MCP en drain ouvert sur MCP_INT (mode MIRROR).\nEncodeurs ENC1-5 et molettes SET / PAGE en direct sur l'ESP32 (pull-ups internes)."
+	(wire
+		(pts
+			(xy 132.08 147.32)
+			(xy 129.54 147.32)
+		)
+		(uuid "0f7a97a6-f56b-4b9a-a939-ea9f9b38f607")
+	)
+	(wire
+		(pts
+			(xy 177.8 147.32)
+			(xy 175.26 147.32)
+		)
+		(uuid "37acea34-0c62-472e-b4db-fecd675a9a4b")
+	)
+	(wire
+		(pts
+			(xy 223.52 147.32)
+			(xy 220.98 147.32)
+		)
+		(uuid "4f6684d3-4719-47bc-a1d5-f1111fe9735e")
+	)
+	(wire
+		(pts
+			(xy 269.24 147.32)
+			(xy 266.7 147.32)
+		)
+		(uuid "e9c3a6bd-05f2-46c8-b9e3-a20b46186287")
+	)
+	(wire
+		(pts
+			(xy 149.86 147.32)
+			(xy 152.4 147.32)
+		)
+		(uuid "d1527ea2-1c14-4906-b7e3-150f2dae4911")
+	)
+	(wire
+		(pts
+			(xy 195.58 147.32)
+			(xy 198.12 147.32)
+		)
+		(uuid "7d487b67-5bec-4702-9903-0a7c9f7b06d5")
+	)
+	(wire
+		(pts
+			(xy 241.3 147.32)
+			(xy 243.84 147.32)
+		)
+		(uuid "ab010bf2-4fdc-4d1c-aa7e-db26904fbc3a")
+	)
+	(wire
+		(pts
+			(xy 287.02 147.32)
+			(xy 289.56 147.32)
+		)
+		(uuid "75979906-8db4-4eb2-b7db-facc098c8f53")
+	)
+	(text "Matrice 6 x 6 sur U6 (0x20) : lignes ROW0-5 = GPA0-5 (sorties, tirées à 0 une par une), colonnes COL0-5 = GPB0-5 (entrées, pull-ups internes).\nROW0 : SW1-6 | ROW1 : SW7-12 | ROW2-4 : switchs 7 directions SW13-15 (A, B, C, D, PUSH -> COL0-4) + clics ENC1-3 (COL5) | ROW5 : clics ENC4-5 (COL0-1), clics des molettes SET / PAGE / MAP / CRTL (SW18-21, COL2-5).\nU7 (0x21) : rotations des switchs 7 directions (GPA0-5) et molettes MAP / CRTL (GPB0-3), pull-ups internes.\nMolettes EC10E (sans poussoir) : clic par un bouton SKRPACE010 sous l'axe, montage type molette de souris.\nGPA7 / GPB7 non utilisés (sorties seules sur le MCP23017 récent). INTA des deux MCP en drain ouvert sur MCP_INT (mode MIRROR).\nEncodeurs ENC1-5 et molettes SET / PAGE en direct sur l'ESP32 (pull-ups internes)."
 		(at 20 262 0)
 		(effects
 			(font
@@ -5542,6 +5598,86 @@
 			(justify left bottom)
 		)
 		(uuid "d271b977-92cc-4252-8e9e-840877939c0d")
+	)
+	(label "ROW5"
+		(at 129.54 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "250319dd-a21c-4865-9ed4-507a239f200c")
+	)
+	(label "ROW5"
+		(at 175.26 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b747456d-6df7-487e-a4a6-f5d613243fc4")
+	)
+	(label "ROW5"
+		(at 220.98 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "105c6e71-0969-4715-9adf-2989945e9baa")
+	)
+	(label "ROW5"
+		(at 266.7 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "91cd2f01-5fe3-4f25-aace-74e1264717c1")
+	)
+	(label "COL2"
+		(at 152.4 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5498c764-35ab-400c-ab18-0c9af59dfb1d")
+	)
+	(label "COL3"
+		(at 198.12 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc381665-4754-4362-a048-cb8e15b8a0f9")
+	)
+	(label "COL4"
+		(at 243.84 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0363e85-da94-434c-9636-754627c7ec56")
+	)
+	(label "COL5"
+		(at 289.56 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3b84a0f-a116-4fc0-9799-2b1b8f6c52eb")
 	)
 	(global_label "ENC1_A"
 		(shape output)
@@ -11133,15 +11269,6 @@
 				)
 			)
 		)
-		(instances
-			(project "twelve_wheel"
-				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
-					(reference "ENC6")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C160889"
 			(at 140.97 132.08 0)
 			(hide yes)
@@ -11150,7 +11277,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "ENC6")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:RotaryEncoder")
 		(at 186.69 132.08 0)
@@ -11202,15 +11338,6 @@
 				)
 			)
 		)
-		(instances
-			(project "twelve_wheel"
-				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
-					(reference "ENC7")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C160889"
 			(at 186.69 132.08 0)
 			(hide yes)
@@ -11219,7 +11346,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "ENC7")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:RotaryEncoder")
 		(at 232.41 132.08 0)
@@ -11271,15 +11407,6 @@
 				)
 			)
 		)
-		(instances
-			(project "twelve_wheel"
-				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
-					(reference "ENC8")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C160889"
 			(at 232.41 132.08 0)
 			(hide yes)
@@ -11288,7 +11415,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "ENC8")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:RotaryEncoder")
 		(at 278.13 132.08 0)
@@ -11340,6 +11476,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C160889"
+			(at 278.13 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "twelve_wheel"
 				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
@@ -11348,9 +11493,644 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 137.16 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "88ea213c-287b-497b-9a0e-1263ef5a947f")
+		(property "Reference" "SW18"
+			(at 138.43 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SKRPACE010 (clic SET)"
+			(at 137.16 148.844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "twelve_wheel:ALPS_SKRPACE010"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "SW18")
+					(unit 1)
+				)
+			)
+		)
 	
-		(property "LCSC" "C160889"
-			(at 278.13 132.08 0)
+		(property "LCSC" "C139797"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:D")
+		(at 146.05 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66373b65-e8f7-4b7a-b577-f9ed3a8b62f0")
+		(property "Reference" "D133"
+			(at 146.05 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 146.05 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 146.05 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 146.05 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 146.05 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 146.05 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "D133")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C81598"
+			(at 146.05 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 182.88 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8fae735e-26a6-4ec9-8537-2556d6fb971e")
+		(property "Reference" "SW19"
+			(at 184.15 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SKRPACE010 (clic PAGE)"
+			(at 182.88 148.844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "twelve_wheel:ALPS_SKRPACE010"
+			(at 182.88 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 182.88 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C139797"
+			(at 182.88 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:D")
+		(at 191.77 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c60a9eb3-560a-4878-8279-6457d853f5f4")
+		(property "Reference" "D134"
+			(at 191.77 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 191.77 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 191.77 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 191.77 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 191.77 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 191.77 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "D134")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C81598"
+			(at 191.77 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 228.6 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4974c55-e111-4981-a049-741e95d4b345")
+		(property "Reference" "SW20"
+			(at 229.87 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SKRPACE010 (clic MAP)"
+			(at 228.6 148.844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "twelve_wheel:ALPS_SKRPACE010"
+			(at 228.6 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 228.6 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C139797"
+			(at 228.6 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:D")
+		(at 237.49 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2aff94a7-dc0d-4cf7-b119-35f5c3977f2d")
+		(property "Reference" "D135"
+			(at 237.49 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 237.49 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "D135")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C81598"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 274.32 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a002ecf-7033-41b5-8dad-d3c03ab719aa")
+		(property "Reference" "SW21"
+			(at 275.59 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SKRPACE010 (clic CRTL)"
+			(at 274.32 148.844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "twelve_wheel:ALPS_SKRPACE010"
+			(at 274.32 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 274.32 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "SW21")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C139797"
+			(at 274.32 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:D")
+		(at 283.21 147.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73203111-1c28-409a-9cd2-9937cabb725c")
+		(property "Reference" "D136"
+			(at 283.21 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 283.21 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 283.21 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 283.21 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 283.21 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 283.21 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6/a693eeb3-9063-4c82-b4ba-08fc2159b84b"
+					(reference "D136")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "LCSC" "C81598"
+			(at 283.21 147.32 0)
 			(hide yes)
 			(effects
 				(font

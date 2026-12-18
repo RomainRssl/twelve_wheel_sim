@@ -11,9 +11,11 @@ La liste complète et à jour est dans le fichier Excel **[nomenclature.xlsx](no
 
 Chaque ligne a un statut : **Validé** (référence et prix vérifiés), **À confirmer** (référence choisie, à valider avec le schéma KiCad ou la CAO), **Estimation** (pas encore de référence précise).
 
-Prix relevés le 18/12/2026 : environ **339 € pour un volant** (les frais JLCPCB répartis sur les 5 cartes : ≈ 79 $ la carte assemblée), et **637 € pour la commande complète** (5 PCB assemblés, donc 4 de rechange), hors frais de port, hors outillage. La partie électronique vient du devis JLCPCB réel du 18/12/2026 : 396,54 $ hors livraison pour 5 cartes assemblées des deux côtés.
+Prix relevés le 18/12/2026 : environ **341 € pour un volant** (les frais JLCPCB répartis sur les 5 cartes : ≈ 79 $ la carte principale assemblée, ≈ 20 $ le jeu de 6 cartes de palettes), et **708 € pour la commande complète** (5 PCB principaux et 30 cartes de palettes assemblés, donc de quoi faire 5 volants électroniquement), hors frais de port, hors outillage. La partie électronique vient du devis JLCPCB réel du 18/12/2026 : 396,54 $ hors livraison pour 5 cartes assemblées des deux côtés.
 
 La liste détaillée des composants posés sur le PCB (BOM et CPL pour JLCPCB) est dans [`hardware/fabrication/jlcpcb/`](../hardware/fabrication/).
+
+Les petites cartes des capteurs Hall des palettes sont un projet KiCad à part : [`hardware/carte_hall/`](../hardware/carte_hall/README.md). Devis JLCPCB du 18/12/2026 : 99,22 $ hors livraison pour 5 panneaux de 30 cartes, dont 2 panneaux assemblés (60 cartes prêtes, 30 nécessaires), soit environ 19,84 $ par volant. Le capteur DRV5055 est compté dans ce prix.
 
 ## Mécanique et quincaillerie : à quoi sert chaque pièce
 

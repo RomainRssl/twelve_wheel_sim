@@ -111,7 +111,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 7. ~~Arrière~~ : fait (voir plus bas).
 8. ~~Découpe pour l'impression~~ : fait (voir plus bas).
 9. ~~Contrôle des interférences, surplombs, export STL~~ : fait, voir [stl/README.md](stl/README.md).
-10. Export vers KiCad : contour du PCB et positions des composants.
+10. ~~Export vers KiCad~~ : fait, voir [hardware/cao](../hardware/cao/README.md). Le PCB a reçu 4 languettes sous les encodeurs et les paliers des molettes.
 
 ## Cloisonnement des LEDs (contre la diffusion d'une LED sur ses voisines)
 

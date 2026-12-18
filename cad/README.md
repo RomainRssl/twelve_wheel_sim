@@ -69,7 +69,7 @@ Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), pet
 - Contour lissé (coins arrondis tangents) et congé de 1,2 mm sur l'arête extérieure du dessus.
 - Panneau central séparé (zone des 5 encodeurs + MULTI), comme le panneau carbone du GSI, entouré d'un liseré de façade de 3 mm.
 - Cadre d'écran en relief de 2 mm autour de la fenêtre 109,6 × 61,6.
-- Ouvertures : Ø 26 encodeurs, Ø 12,4 boutons, Ø 10 switchs 7 directions (trous ronds, pour l'inclinaison et la rotation), 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).
+- Ouvertures : Ø 26 encodeurs, Ø 11,6 boutons (chanfrein 0,4), Ø 10 switchs 7 directions (trous ronds, pour l'inclinaison et la rotation), 14 trous Ø 3,2 pour les LEDs rev, 3 + 3 trous Ø 3,2 pour les drapeaux, fentes des roues SET/PAGE (X = ±90) et MAP/CRTL (X = ±135).
 - Boutons repositionnés sur les trous de la réplique : (∓102,1 ; 51,9), (∓81,7 ; 46,9), (∓71,5 ; 28,8), (∓70,1 ; −36,2), (∓65,7 ; −58,1), (∓52,1 ; −75,5).
 - PCB rogné de ~2 mm en haut des oreilles pour rester dans la coque.
 
@@ -106,7 +106,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 2. ~~Fixations~~ : façade ↔ dos et poignées ↔ plaque faites (voir plus bas).
 3. ~~Molettes~~ : faites (voir plus bas). Cotes de l'encodeur EC10E à vérifier sur pièce.
 4. ~~Capuchons des switchs 7 directions~~ : faits (voir plus bas).
-5. Capuchons des boutons : forme finale, pictogrammes, guidage.
+5. ~~Capuchons des boutons~~ : faits (voir plus bas). Pictogrammes encore à définir.
 6. Maintien de l'écran 5″.
 7. Arrière : sortie du câble spiralé + serre-câble, encombrement du moyeu QR Moza RS07.
 8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
@@ -185,3 +185,15 @@ Le principe est celui des modules du commerce : une paire d'aimants Ø 8 × 3 N5
 - **Tige** : Ø 6, visible sur 4 mm entre la façade et la tête, avec un congé R1 sous la tête. Elle traverse un trou rond Ø 10 avec 2 mm de jeu radial, assez pour l'inclinaison de 9°.
 - **Façade** : les anciennes découpes carrées de 13,5 mm sont rebouchées, il ne reste que le trou rond (dans le panneau des encodeurs pour MULTI).
 - **Fixation** : alésage Ø 2,5 × 6 mm. La forme exacte de la tige du RKJXT (méplat, cannelures) n'est pas lisible sur la fiche technique ; l'alésage est à caler à la réception, comme pour les EC10E.
+
+## Capuchons des boutons (G1 à G6, D1 à D6)
+
+![Capuchons des boutons](capuchons_boutons.png)
+
+Capuchons en PETG transparent, rétroéclairés par la LED SK6812 placée sous chacun.
+
+- **Tête** : Ø 11 × 5,2 mm (z 20,8 → 26), soit 2 mm au-dessus de la façade. Congé R1 sur le dessus et cuvette Ø 8 de 0,4 mm pour le doigt.
+- **Collerette** : Ø 12,4 × 4,2 mm (z 16,6 → 20,8), guidée dans la jupe Ø 12,8 de la façade. Elle bute 0,2 mm sous la façade, ce qui retient le capuchon : il se monte par l'arrière, avant de fermer la façade.
+- **Poussoir** : téton central Ø 2,5 qui appuie sur le bouton tactile SKRPACE010.
+- **Façade** : trous ramenés de Ø 12,4 à Ø 11,6 (0,3 mm de jeu par côté), avec un chanfrein de 0,4 mm.
+- **Pictogrammes** : à définir. Ils peuvent être gravés dans la cuvette, ou peints puis grattés pour laisser passer la lumière.

@@ -31,7 +31,8 @@ Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes repr
 ## Reste à faire
 
 - ~~Mise à jour du PCB depuis le schéma, placement~~ : fait le 18/12/2026 ([rendu](kicad/schema/pcb_placement.png)). Le DRC ne montre plus de conflit de placement, à part 2 courtyards qui se touchent (trous H3/H4 et switchs SW13/SW14, 0,35 mm de jeu réel).
-- Routage, plan de masse, DRC final.
+- ~~Routage~~ : fait le 18/12/2026 avec Freerouting 2.6 ([rendu](kicad/schema/pcb_routage.png)). Sortie de la prise USB-C J1 (VBUS, masse, CC1/CC2) tracée et figée à la main, le reste en automatique. Plan GND sur le dessous, plan +5V sur le dessus. DRC : 0 liaison manquante, 0 erreur d'isolation ; restent les 2 courtyards H3/H4–SW13/SW14 acceptés.
+- Recopier les champs LCSC dans les empreintes (F8 dans KiCad), puis préparer le dossier JLCPCB (Gerber, BOM, CPL).
 - `production/` : Gerber, BOM et CPL pour JLCPCB.
 
 Le contour du PCB et la position des commandes viennent de la CAO (`cad/`) : voir [cao/README.md](cao/README.md). On y trouve une carte KiCad de départ, le CSV de placement, un script de placement automatique et le DXF du contour.

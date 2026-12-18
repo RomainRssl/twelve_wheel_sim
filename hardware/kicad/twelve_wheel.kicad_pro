@@ -510,11 +510,55 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "Alim_3V3_GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "name": "Alim_LEDs",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.45
+      },
+      {
+        "clearance": 0.2,
+        "name": "Puissance",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.45
+      },
+      {
+        "clearance": 0.2,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -522,14 +566,63 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Puissance",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Alimentation et USB/VBUS_IN"
+      },
+      {
+        "netclass": "Alim_LEDs",
+        "pattern": "/LEDs/LED_A_5V"
+      },
+      {
+        "netclass": "Alim_LEDs",
+        "pattern": "/LEDs/LED_B_5V"
+      },
+      {
+        "netclass": "Alim_3V3_GND",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Alim_3V3_GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Alimentation et USB/USB_IN_DP"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Alimentation et USB/USB_IN_DM"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Alimentation et USB/SCR_DP"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Alimentation et USB/SCR_DM"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/ESP_USB_DP"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/ESP_USB_DM"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
       "netlist": "",
       "plot": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "twelve_wheel.dsn",
       "step": "",
       "vrml": ""
     },

@@ -109,7 +109,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 5. ~~Capuchons des boutons~~ : faits (voir plus bas). Pictogrammes encore à définir.
 6. ~~Maintien de l'écran 5″~~ : fait (voir plus bas).
 7. ~~Arrière~~ : fait (voir plus bas).
-8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
+8. ~~Découpe pour l'impression~~ : fait (voir plus bas).
 9. Contrôle des interférences, surplombs, export STL par pièce.
 10. Export vers KiCad : contour du PCB et positions des composants.
 
@@ -239,3 +239,20 @@ De haut en bas :
 Les poignées sont écartées sur les côtés et les ensembles de palettes en dessous.
 
 La vue est obtenue en déplaçant temporairement les corps (`solid.move`), puis en supprimant ces déplacements : le fichier `.sc` reste assemblé.
+
+## Découpe pour le plateau 250 × 250
+
+![Pièces découpées (oreilles en couleur)](decoupe_impression.png)
+
+Seules la façade et le dos dépassent du plateau de la Kobra S1 (301 mm de large). Ils sont coupés par 2 plans verticaux en X = ±118 :
+
+| Pièce | Taille | Contenu |
+|---|---|---|
+| `Facade` (centrale) | 236 × 170 × 24 mm | Écran, boutons G2 à G6 / D2 à D6, switchs, molettes SET / PAGE, 17 bossages |
+| `Facade_oreille_G` / `_D` | 33 × 35 mm environ | Molette MAP / CRTL, 2 bossages |
+| `Dos_imprime` (central) | 236 × 170 × 6 mm | Logement de la plaque, passage du câble |
+| `Dos_oreille_G` / `_D` | 33 × 35 mm environ | Bout du logement de la plaque |
+
+- **Pourquoi X = ±118** : c'est le seul endroit où la coupe ne traverse aucune commande. Elle passe entre le bouton G1 / D1 et le bossage en (±110 ; 58) d'un côté, et la molette MAP / CRTL de l'autre.
+- **Tenue** : la plaque alu reste d'une seule pièce (découpe laser), c'est elle qui porte tout. Chaque oreille de façade est vissée dessus par 2 vis M3 : le bossage existant en (±144,2 ; 45,7) et un nouveau en (±144 ; 57), avec un trou Ø 3,4 ajouté dans la plaque et un lamage dans le dos. Les oreilles du dos sont serrées par les mêmes vis. Le joint de la façade est en plus collé (époxy ou cyanoacrylate) pour un raccord propre.
+- **Autres pièces** : elles tiennent toutes sur le plateau (la plus grande, une poignée, fait 58 × 136 mm).

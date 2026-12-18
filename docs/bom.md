@@ -1,38 +1,16 @@
-# Liste de composants — v1
+# Liste du matériel
 
-Prix indicatifs relevés en décembre 2026, à confirmer au moment de la commande. Total estimé : **250 à 350 €**, quick release et écran compris.
+La liste complète et à jour est dans le fichier Excel **[nomenclature.xlsx](nomenclature.xlsx)** :
 
-| Composant | Référence indicative | Qté | Prix unitaire ≈ |
-|---|---|---|---|
-| Quick release Moza | RS07 | 1 | 55 € |
-| Écran 5″ USB | VoCore Screen 5″ | 1 | 55–70 $ (à vérifier) |
-| Câble USB-C spiralé | — | 1 | 15–25 € |
-| Microcontrôleur | ESP32-S3-WROOM-1-N8 (LCSC C2913198) | 1 | 5,40 $ |
-| Hub USB 2.0 | CH334 ou FE1.1s | 1 | ≈ 1 $ |
-| Expandeur d'E/S | MCP23017 | 1 | ≈ 1 $ |
-| Switch 7 directions | ALPS RKJXT1F42001 (LCSC C160841) | 2 | 5,19 $ |
-| Encodeur à clic | type EC11 avec switch | 7 | 0,50–2 $ |
-| Bouton course courte rétroéclairable | Kailh Choc v1 | 10 | ≈ 0,50 $ |
-| LED adressables | SK6812 MINI-E | ≈ 100 | 0,05–0,10 $ |
-| Adaptateur de niveau | 74AHCT1T125 | 2 | ≈ 0,20 $ |
-| Capteur Hall linéaire + aimant | type SS49E | 6 | ≈ 0,30 $ |
-| Protection USB, passifs, connecteurs | USBLC6, etc. | lot | ≈ 5 $ |
-| PCB + assemblage JLCPCB | 5 exemplaires | lot | 40–80 $ |
-| Plaque alu 4 mm découpée | — | 1 | 20–40 € |
-| Palettes (carbone 3 mm ou impression) | — | 6 | 20–30 € le lot |
-| Filament ASA | 1 kg | 1 | ≈ 25 € |
-| Vis + inserts laiton | — | lot | ≈ 10 € |
+| Onglet | Contenu |
+|---|---|
+| Résumé | Coût total par catégorie, taux de change USD → EUR à ajuster, légende |
+| Nomenclature | Chaque composant : référence fabricant, référence fournisseur (LCSC…), quantité par volant, quantité à commander, prix, statut, lien |
+| Pièces imprimées | Liste des pièces à imprimer et leur matériau |
+| Outillage | Buse acier trempé, fer à inserts, carte de dev… (non compté dans le total) |
 
-## Prototypage (phase 2)
+Chaque ligne a un statut : **Validé** (référence et prix vérifiés), **À confirmer** (référence choisie, à valider avec le schéma KiCad ou la CAO), **Estimation** (pas encore de référence précise).
 
-| Composant | Où | Prix ≈ |
-|---|---|---|
-| Carte de dev ESP32-S3-DevKitC-1 (N8) | Go Tronic | 23,90 € |
+Prix relevés le 18/12/2026 : environ **375 € pour un volant** (≈ 390 € avec les minimums de commande et les pièces de rechange), hors frais de port, hors outillage. La ligne la plus incertaine est l'assemblage du PCB chez JLCPCB, estimée en attendant le schéma.
 
-## Sources
-
-- [Moza RS07 — Son-Vidéo](https://www.son-video.com/article/348-accessoires-gaming/moza-racing/quick-release)
-- [ESP32-S3-WROOM-1-N8 — LCSC](https://www.lcsc.com/product-image/C2913198.html)
-- [ALPS RKJXT1F42001 — LCSC](https://www.lcsc.com/product-image/C160841.html?whichImg=0)
-- [Dimensions VoCore 5″ — German Sim Racing](https://shop.germansimracing.de/en/products/vocore-5-zoll-mpro)
-- [ESP32-S3-DevKitC-1 N8 — Go Tronic](https://gotronic.fr/download-product-page/37653)
+La liste détaillée des composants posés sur le PCB sera générée par KiCad (BOM et CPL pour JLCPCB) dans [`hardware/production/`](../hardware/).

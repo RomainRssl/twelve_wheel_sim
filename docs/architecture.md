@@ -25,7 +25,7 @@ ESP32-S3-WROOM-1-N8  (manette USB HID + LED pilotées par SimHub)
 
 - **Hub USB intégré** : l'écran VoCore est lui-même un périphérique USB ; le hub évite un deuxième câble.
 - **Alimentation** : brancher le câble sur un hub USB alimenté côté rig. Le firmware plafonne la consommation des LED à environ 1 A.
-- **LED** : 86 LED SK6812 MINI-E en 2 chaînes, via un adaptateur de niveau 3,3 V → 5 V (74AHCT1T125). Diffuseurs imprimés translucides avec cloisons entre les segments des anneaux.
+- **LED** : 86 LED SK6812 MINI-E en 2 chaînes, via un adaptateur de niveau 3,3 V → 5 V (SN74AHCT1G125). Diffuseurs imprimés translucides avec cloisons entre les segments des anneaux.
 - **Encodeurs** : les 7 encodeurs sont en direct sur l'ESP32 pour la réactivité. La matrice et les molettes des switchs 7 directions passent par le MCP23017 (interruption sur GPIO21).
 - **Palettes** : 6 capteurs Hall linéaires lus en analogique (embrayages en axe, autres palettes par seuil).
 - **Switchs 7 directions** : ALPS RKJXT1F42001 (4 directions + appui central + molette), comme sur le FSR V2.
@@ -36,8 +36,8 @@ ESP32-S3-WROOM-1-N8  (manette USB HID + LED pilotées par SimHub)
 |---|---|---|
 | USB vers le hub | GPIO19, GPIO20 | USB natif |
 | 6 palettes à capteur Hall | GPIO1, 2, 4, 5, 6, 7 | ADC1 |
-| LED chaîne A : 10 shift, 6 drapeaux, 10 boutons | GPIO8 | via 74AHCT1T125 |
-| LED chaîne B : 5 anneaux × 12 LED | GPIO9 | via 74AHCT1T125 |
+| LED chaîne A : 10 shift, 6 drapeaux, 10 boutons | GPIO8 | via SN74AHCT1G125 |
+| LED chaîne B : 5 anneaux × 12 LED | GPIO9 | via SN74AHCT1G125 |
 | I2C vers MCP23017 | GPIO47 (SDA), GPIO48 (SCL) | 400 kHz |
 | Interruption MCP23017 | GPIO21 | |
 | Encodeur MGU | GPIO10, 11 | |

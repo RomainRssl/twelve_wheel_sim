@@ -4,7 +4,7 @@
 
 *Visuel conceptuel généré par IA (Gemini) à partir du cahier des charges : ce n'est pas encore le volant réel.*
 
-Volant de simracing type formule, fait maison : PCB KiCad assemblé par JLCPCB, coque imprimée en 3D (ASA), plaque structurelle en aluminium, firmware ESP32-S3, intégration SimHub.
+Volant de simracing type formule, fait maison : PCB KiCad assemblé par JLCPCB, coque imprimée en 3D (PETG-CF), plaque structurelle en aluminium noyée dans l'impression, firmware ESP32-S3, intégration SimHub.
 
 Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après une première étude façon Moza FSR V2), avec un écran 5″ et des anneaux de LED autour des encodeurs.
 
@@ -22,13 +22,22 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 | Sujet | Choix | Date |
 |---|---|---|
 | Liaison PC | Câble USB-C spiralé (pas de protocole Moza natif) | 17/12/2026 |
-| Structure | Plaque alu 4 mm + coque et poignées imprimées en ASA, inserts laiton | 17/12/2026 |
+| Structure | Plaque alu 4 mm noyée dans un dos imprimé + coque et poignées imprimées, inserts laiton | 17/12/2026 |
+| Matériau | PETG-CF (buse acier trempé), PETG transparent pour capuchons, diffuseurs et pastilles | 18/12/2026 |
 | Style | Volant d'endurance façon GSI Hyper P1 (au lieu du FSR V2) | 17/12/2026 |
 | Commandes | Celles du GSI ; switchs 7 directions à la place des molettes FUEL et OPT | 17/12/2026 |
 | Écran | VoCore 5″, non tactile | 17/12/2026 |
 | LED des potards | Anneau de 12 LED autour de chaque encodeur | 17/12/2026 |
 | Quick release | Moza RS07 (compatible R25 Ultra) | 17/12/2026 |
 | Microcontrôleur | ESP32-S3-WROOM-1-N8 | 17/12/2026 |
+
+## Construire le volant
+
+- **[Liste du matériel (Excel)](docs/nomenclature.xlsx)** — références, quantités, prix, liens ([explications](docs/bom.md))
+- **[Notice d'assemblage](docs/notice-assemblage.md)** — de la commande à la mise en route dans SimHub (en cours de rédaction)
+- Pièces à imprimer : dossier [`cad/`](cad/) (STL à venir)
+- PCB : dossier [`hardware/`](hardware/) (Gerber, BOM et CPL JLCPCB à venir)
+- Firmware : dossier [`firmware/`](firmware/)
 
 ## Organisation du dépôt
 
@@ -42,8 +51,10 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 ## Documentation
 
 - [Architecture électronique](docs/architecture.md)
-- [Liste de composants](docs/bom.md)
-- [Cotes de référence du FSR V2](docs/cotes-fsr-v2.md)
+- [Liste du matériel](docs/bom.md) et [fichier Excel](docs/nomenclature.xlsx)
+- [Notice d'assemblage](docs/notice-assemblage.md)
+- [CAO : positions, dimensions, reste à faire](cad/README.md)
+- [Cotes de référence du FSR V2](docs/cotes-fsr-v2.md) (première étude, archivée)
 - [Commande de test de la phase 2](docs/commande-phase2.md)
 - [Simulation Wokwi du prototype](firmware/simulation/README.md)
 - [Schéma de câblage du prototype](docs/schema-prototype.png) (source : `docs/gen_schema_prototype.py`)

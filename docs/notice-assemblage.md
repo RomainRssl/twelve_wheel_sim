@@ -75,7 +75,7 @@ Conseils :
 8. **Diffuseurs et pastilles** : insérer les anneaux diffuseurs autour des encodeurs et les pastilles dans les trous de LEDs.
 9. **Capuchons et potards** : clipser les 12 capuchons de boutons, monter les 5 potards sur les axes des encodeurs, les capuchons des switchs 7 directions.
 10. **Molettes** : monter les roues MAP, CRTL, SET, PAGE sur leurs axes. 🚧
-11. **Poignées** : assembler les demi-coques et les visser sur le dos. 🚧
+11. **Poignées** : engager chaque poignée sur ses 2 languettes alu et la visser par l'arrière avec 4 vis M3 × 16. À faire avant les palettes.
 12. **Palettes** :
     - Tarauder M3 les 16 trous Ø 2,5 de la plaque alu.
     - Coller un aimant Ø 5 × 2 dans chaque palette, toujours le même pôle vers le capteur.

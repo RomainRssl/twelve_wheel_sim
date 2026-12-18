@@ -11,6 +11,6 @@ La liste complète et à jour est dans le fichier Excel **[nomenclature.xlsx](no
 
 Chaque ligne a un statut : **Validé** (référence et prix vérifiés), **À confirmer** (référence choisie, à valider avec le schéma KiCad ou la CAO), **Estimation** (pas encore de référence précise).
 
-Prix relevés le 18/12/2026 : environ **470 € pour un volant**, et **630 € pour la commande complète** (5 PCB assemblés chez JLCPCB, donc 4 de rechange), hors frais de port, hors outillage. La partie électronique vient du devis JLCPCB réel du 18/12/2026 : 396,54 $ hors livraison pour 5 cartes assemblées des deux côtés.
+Prix relevés le 18/12/2026 : environ **342 € pour un volant** (les frais JLCPCB répartis sur les 5 cartes : ≈ 79 $ la carte assemblée), et **640 € pour la commande complète** (5 PCB assemblés, donc 4 de rechange). La plaque alu n'est pas encore chiffrée (estimation 40 €), hors frais de port, hors outillage. La partie électronique vient du devis JLCPCB réel du 18/12/2026 : 396,54 $ hors livraison pour 5 cartes assemblées des deux côtés.
 
 La liste détaillée des composants posés sur le PCB (BOM et CPL pour JLCPCB) est dans [`hardware/fabrication/jlcpcb/`](../hardware/fabrication/).

@@ -76,7 +76,12 @@ Conseils :
 9. **Capuchons et potards** : clipser les 12 capuchons de boutons, monter les 5 potards sur les axes des encodeurs, les capuchons des switchs 7 directions.
 10. **Molettes** : monter les roues MAP, CRTL, SET, PAGE sur leurs axes. 🚧
 11. **Poignées** : assembler les demi-coques et les visser sur le dos. 🚧
-12. **Palettes** : monter les 6 palettes avec aimants, ressorts et axes, raccorder les cartes des capteurs Hall. 🚧
+12. **Palettes** :
+    - Tarauder M3 les 16 trous Ø 2,5 de la plaque alu.
+    - Coller un aimant Ø 5 × 2 dans chaque palette, toujours le même pôle vers le capteur.
+    - Coller les 6 cartes Hall sous les tablettes des supports et passer les fils par les trous Ø 6 du dos.
+    - Visser chaque support avec 8 vis M3 × 10.
+    - Placer les ressorts, présenter les 3 palettes dans leurs fentes, enfiler la tige M3 et serrer les écrous nylstop sans bloquer la rotation.
 13. **Câble** : brancher le câble USB-C spiralé et le passer dans le serre-câble. 🚧
 
 ## 6. Mise en route

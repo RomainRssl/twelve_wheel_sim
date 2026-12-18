@@ -89,7 +89,7 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 
 ## Reste à faire en CAO
 
-1. Palettes (2 vitesses + 2 embrayage) : pivots, ressorts, aimants et capteurs Hall, supports.
+1. ~~Palettes~~ : fait (voir plus bas). Reste à vérifier le dégagement avec le moyeu du QR RS07 et dessiner les cartes Hall dans KiCad.
 2. Fixations : façade ↔ dos (inserts M3), poignées ↔ dos/plaque (conversion des maillages en solides).
 3. Molettes MAP/CRTL et SET/PAGE : roues crantées, axes, support des encodeurs couchés.
 4. Capuchons des switchs 7 directions (FUEL, OPT, MULTI).
@@ -105,3 +105,24 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 - **Anneaux des encodeurs** : sous le panneau central, un fût intérieur (Ø 17–18), un fût extérieur (Ø 26–28) et 12 cloisons radiales de 1 mm entre les LEDs, du PCB (+0,2 mm) jusqu'au panneau. Les cloisons montent dans les diffuseurs, fendus par en dessous : il ne reste que 0,6 mm de PETG continu sur le dessus.
 - **LEDs rev et drapeaux** : un puits de 5,2 mm (intérieur 3,8 mm) par LED, sous la façade.
 - **Boutons** : une jupe Ø 14,8 (intérieur 12,8) autour de chaque capuchon, sous la façade.
+
+## Palettes (6, capteur Hall)
+
+![Palettes vues de l'arrière](palettes_vue.png)
+
+Chaque côté porte 3 palettes sur un même support imprimé et un même axe :
+
+| Palette | Usage | Envergure (Y) | Bout de palette |
+|---|---|---|---|
+| `Palette_Vit_*` | Vitesses (montée à droite, descente à gauche) | y 0 → 30 au pivot, −6 → 38 au bout | x ±146, derrière le haut de la poignée |
+| `Palette_Emb_*` | Embrayages (lecture analogique) | y −52 → −20 au pivot | x ±140, derrière le bas de la poignée |
+| `Palette_FN_*` | Fonction (au choix dans SimHub) | y 44 → 60 au pivot | x ±112, derrière la corne haute |
+
+- **Pivot** : axe parallèle à Y en x = ±60, z = −28. Une tige filetée M3 inox de 125 mm par côté (trou Ø 3,1 dans le support, Ø 3,2 dans les palettes), tenue par des écrous nylstop.
+- **Support** (`Support_palettes_G/D`) : semelle 26 × 120 × 4 mm et âme de 10 mm. 8 vis M3 × 10 traversent le dos imprimé et se vissent dans la plaque alu, taraudée M3 (perçage Ø 2,5). Des fentes de 0,4 mm de jeu par côté logent les moyeux Ø 10.
+- **Rappel et butées** : un ressort Ø 5 × 6 mm entre la tablette du support et la palette (logé dans un lamage de chaque côté). Au repos, un ergot sur le moyeu appuie contre le plafond de la fente. En tirant, la palette vient sur une butée de la tablette : 0,7 mm de course à la butée, soit environ 2,4 mm en bout de palette.
+- **Capteur** : aimant Ø 5 × 2 N52 noyé dans la palette à x ±71,5. DRV5055 sur une petite carte 11 × 10 mm collée sous la tablette. Écart de 1,3 mm au repos, qui se réduit quand on tire. Un passage de fils Ø 6 dans le dos et la plaque, en (±79, 38), rejoint le PCB principal.
+- **Dégagements vérifiés** : aucune interférence avec les autres corps solides. Palette en butée, il reste ≥ 0,8 mm avec le maillage des poignées (3,3 mm au repos pour l'embrayage, 5,2 mm pour les vitesses).
+- **Impression** : palettes à plat (face arrière sur le plateau), supports debout sur la semelle. PETG-CF.
+
+À valider au premier essai : la sensibilité des embrayages (course de l'aimant ≈ 0,35 mm). Si la plage est trop courte, on peut rapprocher la butée du bout ou éloigner l'aimant du pivot.

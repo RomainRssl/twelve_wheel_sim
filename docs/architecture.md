@@ -13,7 +13,7 @@ PC + SimHub
 Hub USB 2.0 (sur le PCB) ──USB──► Écran VoCore 5″ (non tactile)
    │ USB
    ▼
-ESP32-S3-WROOM-1-N8  (manette USB HID + LED pilotées par SimHub)
+ESP32-S3-WROOM-1U-N8  (manette USB HID + LED pilotées par SimHub)
    ├── I2C ────► MCP23017 : matrice 5×6 (27 contacts) + molettes des 2 switchs 7 directions
    ├── 14 GPIO ► 7 encodeurs à clic : MGU, ERS, MIX, TC, ABS, BB, DIFF
    ├── 6 ADC ──► 6 palettes à capteur Hall
@@ -25,12 +25,12 @@ ESP32-S3-WROOM-1-N8  (manette USB HID + LED pilotées par SimHub)
 
 - **Hub USB intégré** : l'écran VoCore est lui-même un périphérique USB ; le hub évite un deuxième câble.
 - **Alimentation** : brancher le câble sur un hub USB alimenté côté rig. Le firmware plafonne la consommation des LED à environ 1 A.
-- **LED** : 86 LED SK6812 MINI-E en 2 chaînes, via un adaptateur de niveau 3,3 V → 5 V (SN74AHCT1G125). Diffuseurs imprimés translucides avec cloisons entre les segments des anneaux.
+- **LED** : 92 LED SK6812MINI-B en 2 chaînes, montées sur le dessus du PCB, via un adaptateur de niveau 3,3 V → 5 V (SN74AHCT1G125). Diffuseurs imprimés translucides avec cloisons entre les segments des anneaux.
 - **Encodeurs** : les 7 encodeurs sont en direct sur l'ESP32 pour la réactivité. La matrice et les molettes des switchs 7 directions passent par le MCP23017 (interruption sur GPIO21).
 - **Palettes** : 6 capteurs Hall linéaires lus en analogique (embrayages en axe, autres palettes par seuil).
 - **Switchs 7 directions** : ALPS RKJXT1F42001 (4 directions + appui central + molette), comme sur le FSR V2.
 
-## Affectation des broches (ESP32-S3-WROOM-1-N8) — schéma KiCad du 18/12/2026
+## Affectation des broches (ESP32-S3-WROOM-1U-N8) — schéma KiCad du 18/12/2026
 
 Schéma complet : `hardware/kicad/` (PDF et rendus dans `hardware/kicad/schema/`).
 
@@ -74,7 +74,7 @@ GPA0-1 molette de FUEL, GPA2-3 molette d'OPT, GPA4-5 molette de MULTI, GPB0-1 MA
 
 ### Alimentation
 
-Entrée USB-C 5 V / 3 A (J1, vertical), fusible réarmable 3 A, ESD USBLC6. LDO AMS1117-3.3 pour l'ESP32, les MCP et les capteurs Hall. Hub CH334P alimenté en 5 V (quartz 12 MHz), port 2 vers la prise USB-C de l'écran VoCore (J2, Rp 56 kΩ). LEDs : 92 × SK6812MINI-E, 100 nF par LED, 2 × 47 µF, courant plafonné à 2 A par le firmware.
+Entrée USB-C 5 V / 3 A (J1, vertical), fusible réarmable 3 A, ESD USBLC6. LDO AMS1117-3.3 pour l'ESP32, les MCP et les capteurs Hall. Hub CH334P alimenté en 5 V (quartz 12 MHz), port 2 vers la prise USB-C de l'écran VoCore (J2, Rp 56 kΩ). LEDs : 92 × SK6812MINI-B (dessus), 100 nF par LED, 2 × 47 µF, courant plafonné à 2 A par le firmware.
 
 ## Écran
 

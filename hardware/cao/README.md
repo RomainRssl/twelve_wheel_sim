@@ -54,6 +54,6 @@ Le contrôle d'interférences du PCB avec tout le reste est propre.
 
 ## Points à vérifier sur les vraies pièces
 
-- Les empreintes des EC10E et des RKJXT ne sont pas dans les bibliothèques standard : il faut les dessiner depuis les fiches techniques (et vérifier les cotes sur pièce, comme noté pour la CAO).
-- Choisir la prise USB-C verticale. Son ouverture doit tomber en (0 ; 55), en face du passage de câble.
+- ~~Empreintes des EC10E et des RKJXT~~ : dessinées dans `kicad/twelve_wheel.pretty`. Celle de l'EC10E est vérifiée sur la fiche Alps ; les cotes du boîtier restent à contrôler sur pièce.
+- ~~Prise USB-C verticale~~ : Bossie BX-TYPE-C-MLT16P (C18077699).
 - Les 6 petites cartes des capteurs Hall des palettes sont des PCB séparés : elles ne sont pas dans ce placement.

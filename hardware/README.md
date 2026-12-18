@@ -32,7 +32,9 @@ Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes repr
 
 - ~~Mise à jour du PCB depuis le schéma, placement~~ : fait le 18/12/2026 ([rendu](kicad/schema/pcb_placement.png)). Le DRC ne montre plus de conflit de placement, à part 2 courtyards qui se touchent (trous H3/H4 et switchs SW13/SW14, 0,35 mm de jeu réel).
 - ~~Routage~~ : fait le 18/12/2026 avec Freerouting 2.6 ([rendu](kicad/schema/pcb_routage.png)). Sortie de la prise USB-C J1 (VBUS, masse, CC1/CC2) tracée et figée à la main, le reste en automatique. Plan GND sur le dessous, plan +5V sur le dessus. DRC : 0 liaison manquante, 0 erreur d'isolation ; restent les 2 courtyards H3/H4–SW13/SW14 acceptés.
-- Recopier les champs LCSC dans les empreintes (F8 dans KiCad), puis préparer le dossier JLCPCB (Gerber, BOM, CPL).
-- `production/` : Gerber, BOM et CPL pour JLCPCB.
+- ~~Dossier JLCPCB~~ : fait le 18/12/2026, dans [`fabrication/`](fabrication/README.md) (Gerber, BOM, CPL). Devis obtenu : 396,54 $ hors livraison pour 5 cartes assemblées.
+- ~~Vérifications sur fiches techniques~~ : brochage du CH334P et empreinte des EC10E (ordre A-B-C, perçages) conformes.
+- Commander, en activant « Confirm Parts Placement » pour valider l'orientation des LEDs avant soudure.
+- Dessiner les 6 petites cartes des capteurs Hall des palettes.
 
 Le contour du PCB et la position des commandes viennent de la CAO (`cad/`) : voir [cao/README.md](cao/README.md). On y trouve une carte KiCad de départ, le CSV de placement, un script de placement automatique et le DXF du contour.

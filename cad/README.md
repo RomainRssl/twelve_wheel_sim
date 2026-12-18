@@ -110,7 +110,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 6. ~~Maintien de l'écran 5″~~ : fait (voir plus bas).
 7. ~~Arrière~~ : fait (voir plus bas).
 8. ~~Découpe pour l'impression~~ : fait (voir plus bas).
-9. Contrôle des interférences, surplombs, export STL par pièce.
+9. ~~Contrôle des interférences, surplombs, export STL~~ : fait, voir [stl/README.md](stl/README.md).
 10. Export vers KiCad : contour du PCB et positions des composants.
 
 ## Cloisonnement des LEDs (contre la diffusion d'une LED sur ses voisines)

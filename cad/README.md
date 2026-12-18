@@ -99,3 +99,9 @@ Poignées de la réplique (deux demi-coques assemblées, échelle × 1,078), ré
 8. Découpe pour l'impression (volant ≈ 301 mm > plateau 250 × 250 de la Kobra S1).
 9. Contrôle des interférences, surplombs, export STL par pièce.
 10. Export vers KiCad : contour du PCB et positions des composants.
+
+## Cloisonnement des LEDs (contre la diffusion d'une LED sur ses voisines)
+
+- **Anneaux des encodeurs** : sous le panneau central, un fût intérieur (Ø 17–18), un fût extérieur (Ø 26–28) et 12 cloisons radiales de 1 mm entre les LEDs, du PCB (+0,2 mm) jusqu'au panneau. Les cloisons montent dans les diffuseurs, fendus par en dessous : il ne reste que 0,6 mm de PETG continu sur le dessus.
+- **LEDs rev et drapeaux** : un puits de 5,2 mm (intérieur 3,8 mm) par LED, sous la façade.
+- **Boutons** : une jupe Ø 14,8 (intérieur 12,8) autour de chaque capuchon, sous la façade.

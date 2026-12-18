@@ -30,31 +30,49 @@ ESP32-S3-WROOM-1-N8  (manette USB HID + LED pilotées par SimHub)
 - **Palettes** : 6 capteurs Hall linéaires lus en analogique (embrayages en axe, autres palettes par seuil).
 - **Switchs 7 directions** : ALPS RKJXT1F42001 (4 directions + appui central + molette), comme sur le FSR V2.
 
-## Affectation des broches (ESP32-S3-WROOM-1-N8)
+## Affectation des broches (ESP32-S3-WROOM-1-N8) — schéma KiCad du 18/12/2026
+
+Schéma complet : `hardware/kicad/` (PDF et rendus dans `hardware/kicad/schema/`).
 
 | Fonction | Broches | Remarque |
 |---|---|---|
-| USB vers le hub | GPIO19, GPIO20 | USB natif |
-| 6 palettes à capteur Hall | GPIO1, 2, 4, 5, 6, 7 | ADC1 |
-| LED chaîne A : 10 shift, 6 drapeaux, 10 boutons | GPIO8 | via SN74AHCT1G125 |
-| LED chaîne B : 5 anneaux × 12 LED | GPIO9 | via SN74AHCT1G125 |
-| I2C vers MCP23017 | GPIO47 (SDA), GPIO48 (SCL) | 400 kHz |
-| Interruption MCP23017 | GPIO21 | |
-| Encodeur MGU | GPIO10, 11 | |
-| Encodeur ERS | GPIO12, 13 | |
-| Encodeur MIX | GPIO14, 15 | |
-| Encodeur TC | GPIO16, 17 | |
-| Encodeur ABS | GPIO18, 38 | |
-| Molette BB | GPIO39, 40 | |
-| Molette DIFF | GPIO41, 42 | |
+| USB vers le hub CH334P (port 1) | GPIO19, GPIO20 | USB natif |
+| Palettes gauche (J3) | GPIO1, 2, 4 | ADC1, 100 nF par entrée |
+| Palettes droite (J4) | GPIO5, 6, 7 | ADC1, 100 nF par entrée |
+| LED chaîne A : 14 régime, 6 drapeaux, 12 boutons (D1-D20 puis D81-D92) | GPIO8 | SN74AHCT1G125 + 33 Ω |
+| LED chaîne B : 5 anneaux × 12 LED (D21-D80) | GPIO9 | SN74AHCT1G125 + 33 Ω |
+| I2C vers les 2 MCP23017 | GPIO47 (SDA), GPIO48 (SCL) | pull-ups 4,7 kΩ |
+| Interruption MCP23017 (INTA des deux puces) | GPIO21 | drain ouvert, pull-up 10 kΩ |
+| ENC1 (BIAS) | GPIO10, 11 | |
+| ENC2 (BBOX) | GPIO12, 13 | |
+| ENC3 (SCRL) | GPIO14, 15 | |
+| ENC4 (TC1) | GPIO16, 17 | |
+| ENC5 (TC2) | GPIO18, 38 | |
+| Molette SET (ENC6) | GPIO39, 40 | |
+| Molette PAGE (ENC7) | GPIO41, 42 | |
 | En réserve | GPIO35, 36, 37 | |
-| Évitées | GPIO0, 3, 45, 46 (démarrage), 43, 44 (debug série) | |
+| Non utilisées | GPIO0 (BOOT), 3, 45, 46 (démarrage), 43, 44 (série) | |
 
-### MCP23017
+### MCP23017 n° 1 (U6, adresse 0x20) : matrice 6 × 6
 
-- Matrice 5 × 6 sur 11 broches. 27 contacts utilisés : 10 boutons, 2 × 5 contacts des switchs 7 directions (4 directions + appui), 7 clics d'encodeurs. 3 emplacements libres.
-- 4 broches pour les molettes des 2 switchs 7 directions.
-- 1 broche libre.
+Lignes ROW0-5 = GPA0-5 (sorties), colonnes COL0-5 = GPB0-5 (entrées, pull-ups internes), une diode 1N4148W par contact.
+
+| Ligne | COL0 | COL1 | COL2 | COL3 | COL4 | COL5 |
+|---|---|---|---|---|---|---|
+| ROW0 | SW1 | SW2 | SW3 | SW4 | SW5 | SW6 |
+| ROW1 | SW7 | SW8 | SW9 | SW10 | SW11 | SW12 |
+| ROW2 | FUEL (SW13) A | B | C | D | appui | clic ENC1 |
+| ROW3 | OPT (SW14) A | B | C | D | appui | clic ENC2 |
+| ROW4 | MULTI (SW15) A | B | C | D | appui | clic ENC3 |
+| ROW5 | clic ENC4 | clic ENC5 | clic SET | clic PAGE | clic MAP | clic CRTL |
+
+### MCP23017 n° 2 (U7, adresse 0x21) : molettes
+
+GPA0-1 molette de FUEL, GPA2-3 molette d'OPT, GPA4-5 molette de MULTI, GPB0-1 MAP (ENC8), GPB2-3 CRTL (ENC9). GPA7 et GPB7 ne sont pas utilisés (sorties seules sur les MCP23017 récents).
+
+### Alimentation
+
+Entrée USB-C 5 V / 3 A (J1, vertical), fusible réarmable 3 A, ESD USBLC6. LDO AMS1117-3.3 pour l'ESP32, les MCP et les capteurs Hall. Hub CH334P alimenté en 5 V (quartz 12 MHz), port 2 vers la prise USB-C de l'écran VoCore (J2, Rp 56 kΩ). LEDs : 92 × SK6812MINI-E, 100 nF par LED, 2 × 47 µF, courant plafonné à 2 A par le firmware.
 
 ## Écran
 

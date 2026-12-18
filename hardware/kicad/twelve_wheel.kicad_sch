@@ -1,0 +1,220 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "192a9799-509b-463e-aa3f-57c76b92a8e6")
+	(paper "A4")
+	(lib_symbols)
+	(label "ESP_USB_DP"
+		(at 90 42.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca26b840-00f3-4360-ba81-a357612cf2e8")
+	)
+	(label "ESP_USB_DM"
+		(at 90 45.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89cce8fe-db19-43fe-8b87-f76beec43408")
+	)
+	(label "ESP_USB_DM"
+		(at 130 42.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "896c0291-80f2-4ec0-9d7b-9fb49ed6acd8")
+	)
+	(label "ESP_USB_DP"
+		(at 130 45.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c2330fe-ac0b-4abf-8798-f6f670d80824")
+	)
+	(sheet
+		(at 30 40)
+		(size 60 40)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "c88d9607-ddd9-413a-97d1-9b54997fab95")
+		(property "Sheetname" "Alimentation et USB"
+			(at 30 39.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "alimentation_usb.kicad_sch"
+			(at 30 80.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ESP_USB_DP" bidirectional
+			(at 90 42.54 0)
+			(uuid "b26dfc30-bbe9-4247-b5c8-9baeb70895d7")
+		)
+		(pin "ESP_USB_DM" bidirectional
+			(at 90 45.08 0)
+			(uuid "5b99cc92-9f9f-40cb-99cd-f84cc285995e")
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130 40)
+		(size 60 40)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "673670c4-ca7c-42ef-9bc6-1d2e04db5a6b")
+		(property "Sheetname" "ESP32-S3 et palettes"
+			(at 130 39.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 130 80.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ESP_USB_DM" bidirectional
+			(at 130 42.54 180)
+			(uuid "d6106c06-c61b-470f-9913-3a81d91c62ab")
+		)
+		(pin "ESP_USB_DP" bidirectional
+			(at 130 45.08 180)
+			(uuid "7362520f-ad9c-4b21-a4ba-85741347f548")
+		)
+		(instances
+			(project "twelve_wheel"
+				(path "/192a9799-509b-463e-aa3f-57c76b92a8e6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+    (at 30 100)
+    (size 60 30)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0))
+    (uuid "a693eeb3-9063-4c82-b4ba-08fc2159b84b")
+    (property "Sheetname" "Commandes"
+      (at 30 99.365 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "commandes.kicad_sch"
+      (at 30 130.635 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "twelve_wheel"
+        (path "/192a9799-509b-463e-aa3f-57c76b92a8e6" (page "4"))
+      )
+    )
+  )
+	(sheet
+    (at 130 100)
+    (size 60 30)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0))
+    (uuid "5f9a55b9-af34-4fa5-9ede-83045a1832fc")
+    (property "Sheetname" "LEDs"
+      (at 130 99.365 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "leds.kicad_sch"
+      (at 130 130.635 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "twelve_wheel"
+        (path "/192a9799-509b-463e-aa3f-57c76b92a8e6" (page "5"))
+      )
+    )
+  )
+	(embedded_fonts no)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

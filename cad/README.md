@@ -79,11 +79,11 @@ Capuchon Ø 12 mm en PETG transparent (hauteur 9 mm, posé sur le poussoir), pet
 
 Poignées dessinées pour ce projet (elles remplacent les maillages de la réplique, supprimés du modèle) :
 
-- **Forme** : contour en arcs tangents, extrudé sur 43 mm (z −20 → 23). Le dessous est en retrait derrière la façade, pour les palettes. Congés R12 côté pilote, R10 côté arrière. Encoche du pouce entre la poignée, le flanc et la corne, avec des congés de 6,8 mm devant et 2 mm derrière (limités par la place).
+- **Forme** : contour en arcs tangents, extrudé sur 36 mm (z −16 → 20). La face avant est 4 mm sous la façade. La poignée fait environ 37 à 38 mm de large à mi-hauteur. Congés R9,2 côté pilote, R9 côté arrière, R8 et R6 dans l'encoche du pouce. Ce contour est la version affinée du 18/12 : la première faisait 43 mm d'épaisseur et environ 46 mm de large.
 - **Jeu** de 0,3 mm avec la caisse, au contact du flanc (x ±97,4, y −30 → −6,7) et sous la corne (y ≈ 31 → 33).
-- **Fixation** : la plaque alu est prolongée par 2 languettes par côté (26 × 19 mm le long du flanc, 22 × 25 mm sous la corne). Elles traversent le rebord du dos et s'emboîtent dans un logement de la poignée (jeu de 0,2 mm). 4 vis M3 × 16 par poignée, par l'arrière (lamages Ø 6,5 profonds de 8 mm), se vissent dans les languettes taraudées M3. La poignée tient donc directement sur l'alu.
+- **Fixation** : la plaque alu est prolongée par 2 languettes par côté (26 × 19 mm le long du flanc, 22 × 25 mm sous la corne). Elles traversent le rebord du dos et s'emboîtent dans un logement de la poignée (jeu de 0,2 mm). 4 vis M3 × 16 par poignée, par l'arrière (lamages Ø 6,5 profonds de 4 mm), se vissent dans les languettes taraudées M3. La poignée tient donc directement sur l'alu.
 - **Ordre de montage** : visser les poignées avant de poser les palettes, car les lames cachent certaines vis.
-- **Dégagements** : aucune interférence ; palettes en butée, 2 mm de marge pour les vitesses et 3 mm pour les embrayages.
+- **Dégagements** : aucune interférence ; palettes en butée, 6 mm de marge pour les vitesses et 7 mm pour les embrayages.
 - **Impression** : une pièce par poignée, à découper pour le plateau avec le reste (point 8).
 
 ## Potards des encodeurs
@@ -137,7 +137,7 @@ Aucun fabricant (Fanatec, Simagic, Asetek, Ascher) ne publie la course de ses pa
   - Vitesses et fonction : aimant à 11,5 mm du pivot, 3,3 mm sous le capteur au repos. Environ 80 → 110 mT, à lire par seuil.
   - Embrayages : aimant à 35 mm du pivot, 6,9 mm sous le capteur au repos, 2,5 mm en fin de course. Environ 17 → 120 mT, soit à peu près 1 000 pas d'ADC exploitables.
 - **Fils** : un passage Ø 6 dans le dos et la plaque, en (±79, 38).
-- **Dégagements vérifiés** : aucune interférence entre corps solides. Palette en butée, il reste 2 mm avec la poignée pour les vitesses et 3 mm pour les embrayages.
+- **Dégagements vérifiés** : aucune interférence entre corps solides. Palette en butée, il reste 6 mm avec la poignée pour les vitesses et 7 mm pour les embrayages.
 - **Impression** : palettes à plat, supports debout sur la semelle. PETG-CF.
 
 ### « Clac » magnétique (vitesses et fonction)

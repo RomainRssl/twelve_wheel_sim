@@ -1,0 +1,29 @@
+Twelve Wheel Sim
+Copyright (c) 2026 Romain Roussel
+
+Sauf mention contraire, la conception matérielle (CAO, fichiers d'impression,
+PCB KiCad, plans) et la documentation de ce dépôt sont mises à disposition
+selon les termes de la licence :
+
+    Creative Commons Attribution - Pas d'Utilisation Commerciale -
+    Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)
+
+Texte complet de la licence :
+    https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.fr
+Résumé :
+    https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
+
+En résumé, vous pouvez fabriquer, modifier et partager ce volant, à condition :
+  - de citer l'auteur (Romain Roussel, projet Twelve Wheel Sim) et d'indiquer
+    si des modifications ont été faites ;
+  - de ne pas en faire un usage commercial (pas de vente de volants, de kits
+    ou de pièces issus de ce projet sans accord écrit de l'auteur) ;
+  - de partager vos modifications sous la même licence.
+
+Exceptions :
+  - Le firmware (dossier firmware/) est sous licence GNU GPL v3 ou ultérieure :
+    voir firmware/LICENSE.
+  - Les éléments de tiers (bibliothèques, modèles 3D de composants, marques)
+    restent sous leur propre licence. Les noms et logos GSI, Moza, VoCore,
+    SimHub, etc. appartiennent à leurs propriétaires ; ce projet est
+    seulement « inspiré du GSI Hyper P1 » et n'est affilié à aucune marque.

@@ -70,3 +70,9 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 7. Impression, assemblage et tests
 8. Logiciel PC, SimHub et écran
 9. Finitions
+
+## Licence
+
+- **Matériel et documentation** (CAO, impression 3D, PCB, notice) : [CC BY-NC-SA 4.0](LICENSE). Vous pouvez fabriquer, modifier et partager le volant en citant l'auteur et en partageant vos modifications sous la même licence ; **pas d'usage commercial** sans accord.
+- **Firmware** : [GNU GPL v3](firmware/LICENSE).
+- Projet inspiré du GSI Hyper P1, sans lien avec GSI ni avec les autres marques citées.

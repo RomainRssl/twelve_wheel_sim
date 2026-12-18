@@ -1,5 +1,5 @@
 (kicad_sch
-		(version 20250610)
+			(version 20250610)
 	(generator "konnect")
 	(generator_version "10.0")
 	(uuid "69620a6b-85b6-4119-898e-9b3e03e3c351")
@@ -1038,24 +1038,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 11.43 -7.62 180)
-					(length 2.54)
-					(name "LUG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3836,17 +3818,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 180.34)
-			(xy 158.75 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7a06c83-ecb8-4230-86c1-8fc8232bceec")
-	)
-	(wire
-		(pts
 			(xy 232.41 165.1)
 			(xy 234.95 165.1)
 		)
@@ -3891,17 +3862,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 180.34)
-			(xy 234.95 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f9db155-c379-4fee-bac8-c1f79ed20f9d")
-	)
-	(wire
-		(pts
 			(xy 308.61 165.1)
 			(xy 311.15 165.1)
 		)
@@ -3943,17 +3903,6 @@
 			(type default)
 		)
 		(uuid "61610ef3-7c5b-41ce-bac3-45c66084a3ba")
-	)
-	(wire
-		(pts
-			(xy 308.61 180.34)
-			(xy 311.15 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f857f0f6-267b-464c-9c7a-73f86ae81b59")
 	)
 	(wire
 		(pts
@@ -5864,17 +5813,6 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 158.75 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "46b195fe-30ed-43be-8dfe-1b570823ea1e")
-	)
-	(global_label "GND"
-		(shape passive)
 		(at 234.95 172.72 0)
 		(effects
 			(font
@@ -5897,17 +5835,6 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 234.95 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bfd4f760-5fe2-4f2b-a710-d64650411470")
-	)
-	(global_label "GND"
-		(shape passive)
 		(at 311.15 172.72 0)
 		(effects
 			(font
@@ -5927,17 +5854,6 @@
 			(justify left)
 		)
 		(uuid "d785cd1f-331b-41c6-832c-17e0b240574f")
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 311.15 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "37b013ae-b5fb-42d7-ad89-1456e4767cb9")
 	)
 	(global_label "+3V3"
 		(shape passive)
@@ -6476,7 +6392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "twelve_wheel:ALPS_EC11E_Switch_Vertical"
 			(at 140.97 101.6 0)
 			(hide yes)
 			(effects
@@ -8594,7 +8510,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "twelve_wheel:ALPS_EC11E_Switch_Vertical"
 			(at 186.69 101.6 0)
 			(hide yes)
 			(effects
@@ -8663,7 +8579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "twelve_wheel:ALPS_EC11E_Switch_Vertical"
 			(at 232.41 101.6 0)
 			(hide yes)
 			(effects
@@ -8732,7 +8648,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "twelve_wheel:ALPS_EC11E_Switch_Vertical"
 			(at 278.13 101.6 0)
 			(hide yes)
 			(effects
@@ -8801,7 +8717,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "twelve_wheel:ALPS_EC11E_Switch_Vertical"
 			(at 323.85 101.6 0)
 			(hide yes)
 			(effects

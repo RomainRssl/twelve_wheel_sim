@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.8 0)
 		(layer "F.SilkS")
-		(uuid "0a80bea2-a69e-4228-9059-4dd24686f6a1")
+		(uuid "3675f0c5-11d4-480f-b820-28d84e365317")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "ALPS_SKRPACE010"
 		(at 0 2.8 0)
 		(layer "F.Fab")
-		(uuid "c1b39b5b-99b0-449f-9c75-a82dfd9083f5")
+		(uuid "8a5d312a-8051-4749-bbf6-2e7cc72ae868")
 		(effects
 			(font
 				(size 1 1)
@@ -35,7 +35,7 @@
 		)
 		(fill none)
 		(layer "F.Fab")
-		(uuid "1e4c76ab-7c5d-4b7d-b01b-94d3dea61985")
+		(uuid "bb2c2e73-7a60-4bad-922c-56bcf3707a90")
 	)
 	(fp_rect
 		(start -2.9 -1.9)
@@ -46,35 +46,35 @@
 		)
 		(fill none)
 		(layer "F.CrtYd")
-		(uuid "acc569d0-19b5-49c3-b0b2-77ade5910277")
+		(uuid "94b8ab93-1891-4100-972e-5e61c5ed6fc3")
 	)
 	(pad "1" smd roundrect
 		(at -2.075 -1.075)
 		(size 1.05 0.65)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(roundrect_rratio 0.15)
-		(uuid "42391be7-6dd6-4128-a55f-b6280f0a1ee3")
+		(uuid "573da76d-871b-4d52-84dc-7d978eb4eb45")
 	)
 	(pad "1" smd roundrect
 		(at 2.075 -1.075)
 		(size 1.05 0.65)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(roundrect_rratio 0.15)
-		(uuid "dadc2ea2-4c61-43ec-a4a3-cab8e2346086")
+		(uuid "825780d8-7dd9-4629-844e-d2cb64164b1a")
 	)
 	(pad "2" smd roundrect
 		(at -2.075 1.075)
 		(size 1.05 0.65)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(roundrect_rratio 0.15)
-		(uuid "ec8eee09-babf-4d04-b308-b461fc7b26d5")
+		(uuid "44cab9aa-db21-46be-b519-8c659bb8ab2d")
 	)
 	(pad "2" smd roundrect
 		(at 2.075 1.075)
 		(size 1.05 0.65)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(roundrect_rratio 0.15)
-		(uuid "1ae6475b-b70e-47e3-a618-33868b4e4f66")
+		(uuid "a5e5733d-dc24-4ead-887b-6afcb9ec7b24")
 	)
 	(embedded_fonts no)
 )

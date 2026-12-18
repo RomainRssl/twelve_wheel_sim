@@ -46,7 +46,7 @@ Style volant d'endurance inspiré du GSI Hyper P1 (choix du 17/12/2026, après u
 | Écran | VoCore 5″, non tactile | 17/12/2026 |
 | LED des potards | Anneau de 12 LED autour de chaque encodeur | 17/12/2026 |
 | Quick release | QR Moza 70 mm, réf. RS07 (compatible toutes bases Moza) | 17/12/2026 |
-| Microcontrôleur | ESP32-S3-WROOM-1-N8 | 17/12/2026 |
+| Microcontrôleur | ESP32-S3-WROOM-1U-N8 (sans antenne intégrée, le Wi-Fi ne sert pas) | 18/12/2026 |
 
 ## Construire le volant
 

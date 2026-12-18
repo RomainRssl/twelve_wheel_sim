@@ -18,7 +18,7 @@ Ces fichiers relient le design SolidCraft (`cad/twelve_wheel_gsi.sc`) au futur p
 
 - **CAO** : origine au centre du volant (axe du QR), X vers la droite, Y vers le haut, vue de face.
 - **KiCad** : centre du volant en (150 ; 100) mm sur une feuille A4, Y vers le bas. Le CSV donne les deux.
-- **Faces** : les composants qu'on actionne sont sur le dessus du PCB (côté façade). Les LEDs SK6812MINI-E sont à monter à l'envers, sur le dessous, en éclairant à travers une découpe du PCB. La prise USB-C est aussi sur le dessous, tournée vers la plaque alu.
+- **Faces** : les composants qu'on actionne sont sur le dessus du PCB (côté façade). Les LEDs SK6812MINI-B sont sur le dessus, côté façade, sans découpe dans le PCB (choix fait au placement KiCad, à la place des SK6812MINI-E montées à l'envers). Dans les anneaux, chaque LED est tournée pour laisser au moins 0,9 mm entre les pastilles et dégager les broches des EC11. La prise USB-C est aussi sur le dessous, tournée vers la plaque alu.
 
 ## Composants (127 lignes)
 
@@ -28,7 +28,7 @@ Ces fichiers relient le design SolidCraft (`cad/twelve_wheel_gsi.sc`) au futur p
 | SW13 à SW15 | Switchs 7 directions RKJXT1F42001 (FUEL, OPT, MULTI) | 3 |
 | ENC1 à ENC5 | Encodeurs EC11 des potards (BIAS, B BOX, SCRL, TC1, TC2) | 5 |
 | ENC6 à ENC9 | Encodeurs EC10E des molettes (SET, PAGE, MAP, CRTL), axe parallèle à X | 4 |
-| D1 à D92 | LEDs SK6812MINI-E : 14 rev, 6 drapeaux, 5 anneaux de 12 (tournées pour suivre le cercle), 12 sous les boutons | 92 |
+| D1 à D92 | LEDs SK6812MINI-B (dessus) : 14 rev, 6 drapeaux, 5 anneaux de 12 (tournées pour suivre le cercle), 12 sous les boutons | 92 |
 | J1 | Prise USB-C verticale (référence à choisir) | 1 |
 | H1 à H6 | Trous M3 des entretoises | 6 |
 | MECH1 à MECH4 | Zones des paliers des molettes (pas de composant) | 4 |
@@ -55,6 +55,5 @@ Le contrôle d'interférences du PCB avec tout le reste est propre.
 ## Points à vérifier sur les vraies pièces
 
 - Les empreintes des EC10E et des RKJXT ne sont pas dans les bibliothèques standard : il faut les dessiner depuis les fiches techniques (et vérifier les cotes sur pièce, comme noté pour la CAO).
-- Choisir l'empreinte exacte des SK6812MINI-E en montage inversé (avec la découpe) et celle du bouton SKRPACE010.
 - Choisir la prise USB-C verticale. Son ouverture doit tomber en (0 ; 55), en face du passage de câble.
 - Les 6 petites cartes des capteurs Hall des palettes sont des PCB séparés : elles ne sont pas dans ce placement.

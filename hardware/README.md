@@ -11,7 +11,7 @@ PDF complet : [kicad/schema/twelve_wheel_schema.pdf](kicad/schema/twelve_wheel_s
 | Alimentation et USB | USB-C d'entrée 5 V / 3 A, fusible, ESD, LDO 3,3 V, hub CH334P, USB-C de l'écran VoCore | [1_alimentation_usb.png](kicad/schema/1_alimentation_usb.png) |
 | ESP32-S3 et palettes | Module N8, RESET / BOOT, 2 connecteurs JST-SH 5 broches pour les palettes Hall | [2_esp32.png](kicad/schema/2_esp32.png) |
 | Commandes | 2 × MCP23017, matrice 6 × 6 à diodes, 9 encodeurs, 3 switchs 7 directions | [3_commandes.png](kicad/schema/3_commandes.png) |
-| LEDs | 92 SK6812MINI-E en 2 chaînes, adaptateurs de niveau, découplage | [4_leds.png](kicad/schema/4_leds.png) |
+| LEDs | 92 SK6812MINI-B-012 (montées sur le dessus) en 2 chaînes, adaptateurs de niveau, découplage | [4_leds.png](kicad/schema/4_leds.png) |
 
 Brochage détaillé : [docs/architecture.md](../docs/architecture.md). Les composants portent leur référence LCSC (champ `LCSC`) pour l'assemblage JLCPCB.
 
@@ -30,7 +30,8 @@ Aperçu : [kicad/schema/empreintes.png](kicad/schema/empreintes.png). Cotes repr
 
 ## Reste à faire
 
-- Mise à jour du PCB depuis le schéma, placement (voir `cao/`), routage, DRC.
+- ~~Mise à jour du PCB depuis le schéma, placement~~ : fait le 18/12/2026 ([rendu](kicad/schema/pcb_placement.png)). Le DRC ne montre plus de conflit de placement, à part 2 courtyards qui se touchent (trous H3/H4 et switchs SW13/SW14, 0,35 mm de jeu réel).
+- Routage, plan de masse, DRC final.
 - `production/` : Gerber, BOM et CPL pour JLCPCB.
 
 Le contour du PCB et la position des commandes viennent de la CAO (`cad/`) : voir [cao/README.md](cao/README.md). On y trouve une carte KiCad de départ, le CSV de placement, un script de placement automatique et le DXF du contour.

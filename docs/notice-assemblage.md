@@ -75,7 +75,7 @@ Conseils :
 8. **Diffuseurs et pastilles** : insérer les anneaux diffuseurs autour des encodeurs et les pastilles dans les trous de LEDs.
 9. **Capuchons et potards** : clipser les 12 capuchons de boutons, monter les 5 potards sur les axes des encodeurs, les capuchons des switchs 7 directions.
 10. **Molettes** : coller ou visser les 4 paliers sur le PCB. Enfiler l'axe Ø 3 dans le palier, la roue puis l'encodeur. Vérifier que la roue tourne librement dans la fenêtre du capot une fois la façade posée.
-11. **Poignées** : engager chaque poignée sur ses 2 languettes alu et la visser par l'arrière avec 4 vis M3 × 16. À faire avant les palettes.
+11. **Poignées** : engager chaque poignée sur ses 2 languettes alu et la visser par l'arrière avec 4 vis M3 × 14. À faire avant les palettes.
 12. **Palettes** :
     - Tarauder M3 les 16 trous Ø 2,5 de la plaque alu.
     - Coller un aimant Ø 5 × 2 dans chaque palette, toujours le même pôle vers le capteur.

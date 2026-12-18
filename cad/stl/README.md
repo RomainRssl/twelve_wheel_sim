@@ -2,6 +2,8 @@
 
 Exportés de `twelve_wheel_gsi.sc` le 18/12/2026, avec une tolérance de maillage de 0,02 mm. Tous les maillages sont fermés (étanches).
 
+Avant l'export, le contrôle d'interférences a porté sur l'assemblage complet (231 corps). Il n'a trouvé qu'un défaut : les cloisons des anneaux de LEDs du panneau des encodeurs touchaient les coins des LEDs du PCB, sur quelques centièmes de mm³. Ce défaut est corrigé (dégagement de 0,2 mm autour de chaque LED) : il ne reste aucune interférence.
+
 Les pièces sont exportées dans leur position de montage : le slicer les pose sur le plateau, il faut ensuite les tourner comme indiqué dans la colonne « Orientation ». Un fichier suffixé `_xN` s'imprime N fois.
 
 - **PETG-CF** (buse acier trempé 0,4 ou 0,6) : coques, poignées, palettes, molettes et petites pièces noires.

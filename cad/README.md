@@ -36,8 +36,8 @@ Les positions données sont celles des **composants électriques** (encodeurs, s
 | Boutons G2 / D2 | ∓80,5, 48 |
 | Boutons G3 / D3 | ∓71, 30,4 |
 | Switch 7 directions FUEL / OPT (à la place des molettes du GSI) | ∓68, 8,6 |
-| Molettes au pouce SET / PAGE (position du composant électrique) | ∓72, −15 |
-| Molettes des oreilles MAP / CRTL (position du composant électrique) | ∓119,5, 54 |
+| Molettes au pouce SET / PAGE (encodeur EC10E, axe de la roue) | ∓81,3, −16 (axe ∓88, −16) |
+| Molettes des oreilles MAP / CRTL (encodeur EC10E, axe de la roue) | ∓127,8, 52,7 (axe ∓134, 52,7) |
 | Boutons G4 / D4 | ∓66, −34,6 |
 | Boutons G5 / D5 | ∓64, −54 |
 | Boutons G6 / D6 | ∓54, −72 |
@@ -100,7 +100,7 @@ Poignées dessinées pour ce projet (elles remplacent les maillages de la répli
 
 1. ~~Palettes~~ : fait (voir plus bas). Reste à vérifier le dégagement avec le moyeu du QR RS07 et dessiner les cartes Hall dans KiCad.
 2. ~~Fixations~~ : façade ↔ dos et poignées ↔ plaque faites (voir plus bas).
-3. Molettes MAP/CRTL et SET/PAGE : roues crantées, axes, support des encodeurs couchés.
+3. ~~Molettes~~ : faites (voir plus bas). Cotes de l'encodeur EC10E à vérifier sur pièce.
 4. Capuchons des switchs 7 directions (FUEL, OPT, MULTI).
 5. Capuchons des boutons : forme finale, pictogrammes, guidage.
 6. Maintien de l'écran 5″.
@@ -159,4 +159,15 @@ Le principe est celui des modules du commerce : une paire d'aimants Ø 8 × 3 N5
 - 17 bossages Ø 10 × 7,5 mm sous la façade (z 4 → 11,5), accolés à la paroi de 2 mm, à 6,5 mm du bord. Ils sont répartis tous les 50 mm environ, en évitant les entretoises, les LEDs montées sous le PCB, les passages de fils et la sortie du câble. Le haut des bossages reste à 0,5 mm sous le PCB.
 - Chaque bossage reçoit un insert laiton M3 × 5,7 (trou Ø 4,0 × 6), posé au fer par le dessous avant le montage.
 - Les vis M3 × 10 à tête bombée (ISO 7380) arrivent par l'arrière. Elles passent un lamage Ø 6,5 dans le dos, puis un trou Ø 3,4 dans la plaque alu. La tête appuie sur l'alu : la plaque est serrée entre la façade et le dos.
-- Contrôle d'interférences : rien de nouveau. Il reste les roues des molettes SET et PAGE qui touchent la façade, un défaut déjà présent qui sera traité avec les molettes.
+- Contrôle d'interférences : rien de nouveau (le contact des roues SET/PAGE avec la façade est corrigé avec les molettes).
+
+## Molettes au pouce (SET, PAGE, MAP, CRTL)
+
+![Molettes et capots](molettes_vue.png)
+
+- **Encodeur** : Alps EC10E1220501 (LCSC C160889), un encodeur de molette de souris à axe creux. Il a 12 impulsions et 24 crans, et son axe est à 9 mm du PCB (z 22,6). Un EC11 couché ne tient pas : il n'y a que 7,4 mm entre le PCB et le dessous de la façade.
+- **Roues** : SET/PAGE Ø 18 × 8 mm avec 30 stries, MAP/CRTL Ø 17 × 7 mm avec 28 stries. Chanfreins de 0,6 mm. Alésage Ø 3,05 pour un axe acier Ø 3 qui traverse le palier, la roue et l'encodeur.
+- **Paliers** (`Palier_*`) : flasques de 2 mm côté extérieur, posés sur le PCB, avec un trou Ø 3,2.
+- **Capots** : la façade est surélevée de 4 mm (z 24 → 28) au-dessus de chaque molette. Coins R4, congé R2 sur le dessus. Une fenêtre laisse passer la roue, et des logements par-dessous reçoivent l'encodeur et le palier. Les roues dépassent du capot d'environ 3,5 mm (SET/PAGE) et 3 mm (MAP/CRTL).
+- **Position des axes** : SET/PAGE en (±88 ; −16), MAP/CRTL en (±134 ; 52,7).
+- **À vérifier à la réception des encodeurs** : la hauteur et l'épaisseur du boîtier (modélisé 9,8 × 4,4 × 13 mm), et la forme du trou de l'axe (Ø 3,6 annoncé : rond, à méplat ou cannelé ?). Il faudra peut-être un axe à méplat ou une petite douille d'adaptation.

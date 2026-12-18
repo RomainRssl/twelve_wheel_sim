@@ -58,7 +58,7 @@ Conseils :
 ## 4. Préparer l'électronique
 
 1. Contrôler visuellement le PCB assemblé par JLCPCB.
-2. Souder les composants traversants : 5 encodeurs des potards, encodeurs des molettes. 🚧
+2. Souder les composants traversants : 5 encodeurs des potards (EC11), 4 encodeurs des molettes (EC10E). 🚧
 3. Contrôler au multimètre l'absence de court-circuit entre 5 V, 3,3 V et la masse.
 4. Brancher le PCB seul au PC et flasher le firmware (voir [firmware/](../firmware/README.md)). 🚧
 5. Tester chaque commande et chaque LED avant de fermer le volant (outil de test : 🚧).
@@ -74,7 +74,7 @@ Conseils :
 7. **Panneau des encodeurs, cadre d'écran** : mettre en place. 🚧
 8. **Diffuseurs et pastilles** : insérer les anneaux diffuseurs autour des encodeurs et les pastilles dans les trous de LEDs.
 9. **Capuchons et potards** : clipser les 12 capuchons de boutons, monter les 5 potards sur les axes des encodeurs, les capuchons des switchs 7 directions.
-10. **Molettes** : monter les roues MAP, CRTL, SET, PAGE sur leurs axes. 🚧
+10. **Molettes** : coller ou visser les 4 paliers sur le PCB. Enfiler l'axe Ø 3 dans le palier, la roue puis l'encodeur. Vérifier que la roue tourne librement dans la fenêtre du capot une fois la façade posée.
 11. **Poignées** : engager chaque poignée sur ses 2 languettes alu et la visser par l'arrière avec 4 vis M3 × 16. À faire avant les palettes.
 12. **Palettes** :
     - Tarauder M3 les 16 trous Ø 2,5 de la plaque alu.

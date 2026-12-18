@@ -19,6 +19,8 @@ Le coût dépend du nombre de volants fabriqués d'un coup, à cause des minimum
 | Coût par volant | ≈ 621 € | ≈ 405 € | ≈ 376 € | ≈ 332 € | ≈ 305 € |
 | Dépense totale | ≈ 621 € | ≈ 811 € | ≈ 1 127 € | ≈ 1 330 € | ≈ 1 523 € |
 
+**Choix retenu (18/12/2026) : 2 cartes principales assemblées + 3 nues, 259,73 $ hors port.** Ça couvre 1 ou 2 volants ; les 3 PCB nus restent en réserve.
+
 Ce qui pèse pour un seul volant :
 
 - Les PCB principaux se commandent par 5 chez JLCPCB, avec ≈ 169 $ de frais fixes par commande (ingénierie, pochoir, mise en route). Deux devis réels : 2 assemblés + 3 nus pour 259,73 $ (pour 1 ou 2 volants) et 5 assemblés pour 396,54 $ (pour 3, 4 ou 5 volants). La dépense PCB est donc la même pour 1 et 2 volants, et la même pour 3, 4 et 5.

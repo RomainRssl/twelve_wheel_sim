@@ -30,3 +30,8 @@ Projet enregistré sur le compte JLCPCB sous le nom « twelve_wheel_gerbers ». 
 Délais : PCB 2 jours, assemblage 4 à 5 jours. Livraison UPS en plus (colis de 2,5 à 2,7 kg).
 
 Tous les composants étaient en stock. Lors de l'import, JLCPCB décoche les lignes de la BOM qui pointent vers la même pièce (molettes EC10E, J3/J4, RESET/BOOT, MCP23017) et les LEDs (« assemblage difficile ») : il faut les recocher à la main.
+
+
+## Choix retenu
+
+Le 18/12/2026 : **2 cartes assemblées + 3 PCB nus**, 259,73 $ hors livraison. Pas de commande passée à ce jour.

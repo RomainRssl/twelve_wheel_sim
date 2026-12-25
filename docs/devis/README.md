@@ -31,4 +31,4 @@ La plaque n'est pas dans cette demande. Pages non lues en entier, informations t
 | [Golfe Laser](https://www.golfe-laser.com/decoupe-laser/aluminium/) (Morbihan) | Oui (1 à 6 mm) | À demander |
 | [Laserkit](https://laserkit.fr/19-tole-aluminium) (Var) | Sur demande | À demander |
 
-Point à vérifier : Tolery conseille des trous d'au moins 0,7 × l'épaisseur, soit 2,8 mm ici. Nos 26 avant-trous de Ø 2,5 sont en dessous : demander s'ils peuvent être percés, ou faire seulement marquer leur centre.
+**Choix du 25/12/2026 : l'atelier grave seulement le centre des 26 trous**, qui sont ensuite percés à Ø 2,5 et taraudés M3 à la main. Le taraudage n'est donc plus à demander, mais la gravure l'est. À envoyer, quantité 2 : `plaque_alu_4mm_marquage.dxf` et `plaque_alu_4mm_marquage.pdf`, dans [`cad/plaque_alu/`](../../cad/plaque_alu/). Ne pas envoyer le STEP, qui contient les trous.

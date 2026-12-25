@@ -65,7 +65,7 @@ Conseils :
 
 ## 5. Assembler le volant
 
-1. **Plaque alu dans le dos imprimé** : poser la plaque dans son logement.
+1. **Plaque alu dans le dos imprimé** : la plaque arrive avec 26 croix gravées. Avant tout montage, pointer chaque croix, percer à Ø 2,5, tarauder M3 de part en part, ébavurer et enlever les copeaux. Poser ensuite la plaque dans son logement.
 2. **Quick release** : fixer le QR Moza à l'arrière par les 6 vis M5 (cercle de 70 mm), qui traversent le dos et la plaque.
 3. **Entretoises** : visser les 6 entretoises sur la plaque.
 4. **Écran** : mettre en place l'écran VoCore 5″ et son maintien. 🚧
@@ -77,7 +77,6 @@ Conseils :
 10. **Molettes** : coller ou visser les 4 paliers sur le PCB. Enfiler l'axe Ø 3 dans le palier, la roue puis l'encodeur. Vérifier que la roue tourne librement dans la fenêtre du capot une fois la façade posée.
 11. **Poignées** : engager chaque poignée sur ses 2 languettes alu et la visser par l'arrière avec 4 vis M3 × 8. À faire avant les palettes.
 12. **Palettes** :
-    - Tarauder M3 les 16 trous Ø 2,5 de la plaque alu.
     - Coller un aimant Ø 5 × 2 dans chaque palette, toujours le même pôle vers le capteur.
     - Clac magnétique (vitesses et fonction) : coller un aimant Ø 8 × 3 sous chaque palette et un autre dans le pont du support, pôles opposés (ils doivent s'attirer). Coller un patin de 0,5 mm sur le pont.
     - Coller les 6 cartes Hall sous les tablettes des supports et passer les fils par les trous Ø 6 du dos.

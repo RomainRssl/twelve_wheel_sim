@@ -58,6 +58,8 @@ Environ 145 € pour un seul volant, 114 € par volant si on en fait 5 (port de
 
 Fichiers dans [`cad/plaque_alu/`](../cad/plaque_alu/) : `plaque_alu_4mm.step` (pour le devis), `plaque_alu_4mm.dxf` (contour 1:1) et `plaque_alu_4mm_taraudages.pdf` (plan des 26 taraudages M3).
 
+**Choix du 25/12/2026 : 26 trous seulement marqués par l'atelier**, percés à Ø 2,5 et taraudés M3 à la main. Fichiers à envoyer : `plaque_alu_4mm_marquage.dxf` et `plaque_alu_4mm_marquage.pdf` (pas le STEP, qui contient les trous).
+
 - 293,5 × 161,7 × 4 mm, environ 325 g en aluminium.
 - Trous : 26 × Ø 2,5 à tarauder M3 (supports de palettes, poignées, serre-câble), 19 × Ø 3,4 (vis de façade), 6 × Ø 3,2, 6 × Ø 5,5 (QR Moza), 2 × Ø 6, et les lumières de 8 mm.
 - Prix approximatif relevé sur JLCCNC le 18/12/2026, aluminium 5052 brut : 10,89 $ la découpe, taraudage estimé à environ 5 $ (JLCCNC ne le chiffre qu'après commande), port DHL 25,90 $. Aucune commande passée.
